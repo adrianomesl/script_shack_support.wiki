@@ -38,7 +38,7 @@ Time to wait between clicks of a single avatar. This pause *8does not** apply to
 
 **ShowHoverTexts** (yes|no) : Default yes
 When Applause machine is in a state other than running (initializing, updating, admin mode, etc.) clicks are disabled. To help everybody know what's going on a hover text is shown by default. 
-We can disable all hover texts by setting this value to `no`. If hover texts are disabled the notifications are sent to local chat.
+We can disable all hover texts by setting this value to `no`. If hover texts are disabled the notifications are whispered in local chat.
 
 #### [AdminGrantList]
 
