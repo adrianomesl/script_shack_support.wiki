@@ -33,6 +33,13 @@ Whether the emote should be said in local chat or not.
 **ClickPause** <integer> - Default: 0
 Time to wait between clicks of a single avatar. This pause *8does not** apply to clicks from different avatars.
 
+**ClickPause** <integer> - Default: 0
+Time to wait between clicks of a single avatar. This pause *8does not** apply to clicks from different avatars.
+
+**ShowHoverTexts** (yes|no) : Default yes
+When Applause machine is in a state other than running (initializing, updating, admin mode, etc.) clicks are disabled. To help everybody know what's going on a hover text is shown by default. 
+We can disable all hover texts by setting this value to `no`. If hover texts are disabled the notifications are sent to local chat.
+
 #### [AdminGrantList]
 
 List of UUIDs of the avatars that are granted administration access to the machine. Having administration access means that they avatar can open and interact with the administration menu which provides a way to modify the `[General]` settings.
