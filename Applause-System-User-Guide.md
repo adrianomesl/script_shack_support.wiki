@@ -120,4 +120,11 @@ If an administrator touches the Updater while it's in running state an administr
 
 When an Applause machine receives a configuration update, it processes it, it deletes it and goes back to running state with the new settings applied.
 
+# What's next?
+
+**We are here to help**. Use the [Contact](https://github.com/adrianomesl/script_shack_support/wiki/Contact) page to learn how to ask for help.
+
+## Was this page helpful? 
+
+If this page was not helpful enough or it's out of date; please let us know; **we want to make it better!**.
 
