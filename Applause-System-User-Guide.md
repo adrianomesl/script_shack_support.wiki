@@ -93,3 +93,14 @@ This will copy the UUID in your clipboard. From there, go to the settings noteca
 While in running state we can put the Applause machine in **admin mode**. For this we need to click on the object and hold down the mouse key for 3 (three) seconds or more. If the avatar doing this is the object's owner or its ID is listed in the `AdminGrantList`, the admin menu will popup.
 
 The admin menu allows to modify the running settings that are under the `[General]` section.
+
+## Update the machine
+
+Applause machine is designed to make it easier for venue owners or officers to adjust it's behaviour by taking a configuration file on-the-fly while in `running` state.
+For this we need a second object: the **Applause machine Updater**. We are going to discuss this in following sections.
+
+If there are multiple machines running near an Updater, all of them will receive the new configuration file. **This process is ideal for situations when multiple artists perform live one after the other and we want each of them to have a distinctive set of emotes**.
+
+## Applause machine Updater
+
+
