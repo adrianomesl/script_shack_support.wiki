@@ -16,6 +16,16 @@ When an avatar touches the Applause machine the following happens:
  
 ## Configure the Applause machine
 
+### Memory constraint
+
+A configuration file will be processed up to the first *2500 bytes*. Everything beyond this limit will be ignored to prevent the script from crashing due to memory overflow.
+
+When updating the machine with a new set of emote phrases, it helps to sort the lines by length from shortest to longest. This way more lines will fit.
+
+If you have more lines than the script can process, split the file and use the updater to strategically load new phrases during the show.
+
+### Configuration file
+
 Applause machine is configured via a notecard. The settings are grouped in the following optional sections:
 
   * [General]
