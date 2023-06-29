@@ -88,3 +88,8 @@ There are two ways you can use sounds:
 
 This will copy the UUID in your clipboard. From there, go to the settings notecard and paste the value as a line below the section titled [Sounds].
 
+## Open the administration menu
+
+While in running state we can put the Applause machine in **admin mode**. For this we need to click on the object and hold down the mouse key for 3 (three) seconds or more. If the avatar doing this is the object's owner or its ID is listed in the `AdminGrantList`, the admin menu will popup.
+
+The admin menu allows to modify the running settings that are under the `[General]` section.
