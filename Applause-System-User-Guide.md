@@ -6,12 +6,11 @@ SS{sme}'s Applause system is composed of two parts:
 
 # Applause machine
 
-## What does the machine do?
+When an avatar touches the Applause machine the following happens:
 
-Applause machine, when touched by an avatar does the following:
+  * **Play a sound**. The sound is picked semi-randomly from a list of predefined sounds.
 
-  * Play a sound. The sound is picked semi-randomly from a list of predefined sounds.
-  * Emotes using the name of the avatar who touched the object. The phrase that gets said in local chat is picked semi-randomly from a list of predefined phrases. **Emotes** can be turned of, in which case only the sounds (if there's any) will be played.
+  * **Emotes as the touching avatar**. The phrase said in local chat is picked semi-randomly from a list of predefined phrases. **Emotes** can be turned of, in which case only the sounds (if there's any) will be played.
 
 **The Applause machine is a must-have gadget for venues where attendance is meant to applaud live performers**.
  
@@ -101,6 +100,24 @@ For this we need a second object: the **Applause machine Updater**. We are going
 
 If there are multiple machines running near an Updater, all of them will receive the new configuration file. **This process is ideal for situations when multiple artists perform live one after the other and we want each of them to have a distinctive set of emotes**.
 
-# Updater
+# Applause machine Updater
+
+An object hosting the updater script can communicate with machines and give them a configuration notecard.
+
+## Configure Applause machine Updater
+
+The updater is is configured via a notecard. as of version `1.0.0` the only setting available is the `[AdminGrantList]` which, if present, should be exactly the same used for the Applause machine.
+
+If no grant list is given, the only one allowed to interact with it is the object's owner.
+
+## Setup the Updater
+
+As we mentioned before, the job of the updater is to transfer a notecard with configuration settings to Applause machines nearby. 
+
+Administrators can create **up to 9 (nine)**(*) configuration notecards and put them inside the Updater's inventory.
+
+If an administrator touches the Updater while it's in running state an administration menu will popup containing one button for each available notecard. Touching a button will trigger the dialog between Updater and nearby machines, resulting in the corresponding notecard being transferred to all the machines. 
+
+When an Applause machine receives a configuration update, it processes it, it deletes it and goes back to running state with the new settings applied.
 
 
