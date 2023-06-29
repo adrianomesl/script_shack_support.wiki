@@ -1,10 +1,10 @@
-# Applause System User Guide
-
 SS{sme}'s Applause system is composed of two parts:
 
   * **Applause machine**. The object with which the public interacts by touching it. There can be multiple machines rezzed at the same time.
 
   * **Updater**. An object that makes it easier to change settings in bulk to all rezzed machines and on-the fly. No more than one updater is needed or even recommended.
+
+# Applause machine
 
 ## What does the machine do?
 
@@ -101,6 +101,6 @@ For this we need a second object: the **Applause machine Updater**. We are going
 
 If there are multiple machines running near an Updater, all of them will receive the new configuration file. **This process is ideal for situations when multiple artists perform live one after the other and we want each of them to have a distinctive set of emotes**.
 
-## Applause machine Updater
+# Updater
 
 
