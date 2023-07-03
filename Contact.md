@@ -1,4 +1,4 @@
-Contact Information for Script Shack {sme}'s customers
+Contact Information for Script Shack {sng}'s customers
 
 ## Contact person: AdrianOme Resident
 
@@ -8,6 +8,6 @@ Contact Information for Script Shack {sme}'s customers
 
 ## In-world locations
 
-  * Script Shack {sme} - The shack: http://maps.secondlife.com/secondlife/Vacit/45/175/3001
+  * Script Shack {sng}- The shack: http://maps.secondlife.com/secondlife/Vacit/45/175/3001
 
   * AdrianO's store: http://maps.secondlife.com/secondlife/Vacit/60/173/72
