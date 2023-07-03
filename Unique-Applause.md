@@ -1,4 +1,4 @@
-SS{sme}'s Applause system is composed of two parts:
+SS{sng}'s Unique Applause system is composed of two parts:
 
   * **Applause machine**. The object with which the public interacts by touching it. There can be multiple machines rezzed at the same time.
 
