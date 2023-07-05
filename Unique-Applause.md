@@ -18,7 +18,7 @@ When an avatar touches the Applause machine the following happens:
 
 ### Memory constraint
 
-A configuration file will be processed up to the first *2500 bytes*. Everything beyond this limit will be ignored to prevent the script from crashing due to memory overflow.
+A configuration file will be processed up to the first *60 000 bytes*. Everything beyond this limit will be ignored to prevent the script from crashing due to memory overflow.
 
 When updating the machine with a new set of emote phrases, it helps to sort the lines by length from shortest to longest. This way more lines will fit.
 
