@@ -6,11 +6,9 @@ SS{sng}'s Unique Applause HUD is Unique Applause system for personal use. All th
 
 A configuration file will be processed up to the first *60 000 bytes*. Everything beyond this limit will be ignored to prevent the script from crashing due to memory overflow.
 
-When updating the machine with a new set of emote phrases, it helps to sort the lines by length from shortest to longest. This way more lines will fit.
-
 ### Configuration file
 
-Applause machine is configured via a notecard. The settings are grouped in the following optional sections:
+Applause HUD is configured via a notecard. The settings are grouped in the following optional sections:
 
   * [General]
   * [EmoteVars]
@@ -34,15 +32,15 @@ We can define variables to be used in emote phrases to inject values in real tim
 
 #### [Emotes]
 
-List of phrases that are emoted in local chat by the avatar who clicks on the machine.
-Since these are emotes the phrases must be written in third person **not including the author**, for example: `screams loudly`.
+List of phrases that are emoted in nearby chat. Since these are emotes the phrases must be written in third person **not including the author**, for example: `screams loudly`.
 
 If we want to inject a variable we just use the name of the variable enclosed by `{}` like this: `screams {ArtistName}'s name loudly`. When this phrase is emoted everyone will see: `... screams Paradorn's name loudly`. 
 
-Variables are not needed in most cases because the Applause machine allows us to update phrases on the fly, so we can just hardcode the artist name in the phrase.
-However, using variables makes it easier to share phrases with other Applause users.
+Although emote variables are not required, using them makes it easier to share phrases with other Applause users.
 
-**Don't worry if all this is a bit confusing now. Just know that the feature exists and go on using the Applause machine without variables. You'll find out what they are good for when you need them**.
+Variables can also be used to re-use emotes without re-listing them in each artist-specific notecard. If the `[Emotes]` section is not present, whatever is in the HUD at that moment is kept an used. This means that you can create a configuration notecard with only `[EmoteVars]`.
+
+**Don't worry if all this is a bit confusing now. Just know that the feature exists and go on using the HUD without variables. You'll find out what they are good for when you need them**.
 
 #### [Sounds]
 
