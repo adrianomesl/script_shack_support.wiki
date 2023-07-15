@@ -34,12 +34,6 @@ We can define variables to be used in emote phrases to inject values in real tim
 
 List of phrases that are emoted in nearby chat. By default the owner's display name is added at the beginning of each emote; so it's expected that the phrase is written in third person, for example: `screams loudly`. We can however use a trick to turn the phrase into a regular sentence by adding a semicolon followed by a sentence: `: I think this is great!` (note the semicolon being the first character).
 
-##### Anonymous emotes
-
-Since `v1.1.0` we can also use anonymous phrases. If we use the anonymous mark, the phrase is going to be said in nearby chat without any mention of the person saying it. To mark a phrase as anonymous we add a question mark at the beginning: 
-
-    ? This is an anonymous phrase... Wait, who said that?
-
 ##### Variables
 If we want to inject a variable we just use the name of the variable enclosed by `{}` like this: `screams {ArtistName}'s name loudly`. When this phrase is emoted everyone will see: `... screams Paradorn's name loudly`. 
 
