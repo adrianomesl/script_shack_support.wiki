@@ -34,6 +34,9 @@ We can define variables to be used in emote phrases to inject values in real tim
 
 List of phrases that are emoted in nearby chat. By default the owner's display name is added at the beginning of each emote; so it's expected that the phrase is written in third person, for example: `screams loudly`. We can however use a trick to turn the phrase into a regular sentence by adding a semicolon followed by a sentence: `: I think this is great!` (note the semicolon being the first character).
 
+You can use any Unicode characters listed in the following page:  
+https://wiki.secondlife.com/wiki/Unicode_cheat_sheet
+
 ##### Variables
 If we want to inject a variable we just use the name of the variable enclosed by `{}` like this: `screams {ArtistName}'s name loudly`. When this phrase is emoted everyone will see: `... screams Paradorn's name loudly`. 
 
