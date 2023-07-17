@@ -36,16 +36,16 @@ Applause machine is configured via a notecard. The settings are grouped in the f
 
 #### [General]
 
-**ShowEmotes** (yes|no) - Default: yes
+**ShowEmotes** (yes|no) - Default: yes  
 Whether the emote should be said in local chat or not.
 
-**ClickPause** <integer> - Default: 0
+**ClickPause** <integer> - Default: 0  
 Time to wait between clicks of a single avatar. This pause *8does not** apply to clicks from different avatars.
 
-**ClickPause** <integer> - Default: 0
+**ClickPause** <integer> - Default: 0  
 Time to wait between clicks of a single avatar. This pause *8does not** apply to clicks from different avatars.
 
-**StatusMessages** (hover|local|none) : Default hover
+**StatusMessages** (hover|local|none) : Default hover  
 When Applause machine is in a state other than running (initializing, updating, admin mode, etc.) clicks are disabled or enabled only to admins.
 To help everybody know what's going on a hover text is shown by default above the machine object. 
 There are three possible outputs for these messages: 
@@ -78,6 +78,9 @@ Variables are not needed in most cases because the Applause machine allows us to
 However, using variables makes it easier to share phrases with other Applause users.
 
 **Don't worry if all this is a bit confusing now. Just know that the feature exists and go on using the Applause machine without variables. You'll find out what they are good for when you need them**.
+
+You can use any Unicode characters listed in the following page:  
+https://wiki.secondlife.com/wiki/Unicode_cheat_sheet
 
 #### [Sounds]
 
