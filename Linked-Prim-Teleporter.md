@@ -30,3 +30,11 @@ The best way to understand how this works is to experiment with different values
 **RestrictToGroup** ( yes | no ) - Default: no  
 The teleportation object will have an assigned group most of the times. We can allow teleportation to avatars who are wearing a tag from that same group by setting this variable to `yes`. 
 
+# What's next?
+
+**We are here to help**. Use the [Contact](https://github.com/adrianomesl/script_shack_support/wiki/Contact) page to learn how to get support.
+
+## Was this page helpful? 
+
+If this page was not helpful enough or it's out of date; please let us know; **we want to make it better!**.
+
