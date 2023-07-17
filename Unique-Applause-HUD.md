@@ -17,10 +17,10 @@ Applause HUD is configured via a notecard. The settings are grouped in the follo
 
 #### [General]
 
-**ShowEmotes** (yes|no) - Default: yes
+**ShowEmotes** (yes|no) - Default: yes  
 Whether the emote should be said in local chat or not.
 
-**PlaySound** (yes|no) - Default: yes
+**PlaySound** (yes|no) - Default: yes  
 Whether the sound should be played.
 
 #### [EmoteVars]
