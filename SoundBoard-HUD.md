@@ -26,11 +26,14 @@ Transparency of the area behind the buttons.
 
 #### [Page1], [Page2], [Page3], [Page4]
 
-The HUD has four pages from 1 to 4. Each page has up to 8 buttons. In the notecard we assing sounds to each button of each page as follows: 
+The HUD has four pages from 1 to 4. Each page has up to 8 buttons. In the notecard we assign sounds to each button of each page as follows: 
 
-  1 = Emote#UUID
+  1 = Emote#<sound>
 
   * **Emote**. The emote is said in nearby chat along the sound. This should be 
+
+  * **<sound>**. This is the name of a sound inside the HUD's inventory or the UUID of any sound.
+
 # What's next?
 
 **We are here to help**. Use the [Contact](https://github.com/adrianomesl/script_shack_support/wiki/Contact) page to learn how to get support.
