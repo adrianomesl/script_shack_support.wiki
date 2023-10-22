@@ -42,11 +42,15 @@ The package you receive when you buy the product includes two textures:
 
   1. **sound_board_uv_layout**. The UV layout of the buttons area.
 
-    https://scriptshack.net/common/img/docs/sound_board/sound_board-uv_layout.png
+![Buttons page UV layout](https://scriptshack.net/common/img/docs/sound_board/sound_board-uv_layout.png)
+
+This is the layout of one single page of buttons. This file is not to be applied to the HUD for it won't work on it's own. The object expects a 1024x1024 texture having all four pages, as shown in the next texture. 
 
   2. **sound_board_texture**. The default texture. 
 
-    https://scriptshack.net/common/img/docs/sound_board/sound_board-texture.png
+![HUD texture ready to be applied](https://scriptshack.net/common/img/docs/sound_board/sound_board-texture.png)
+
+As you see here, the 
 
 These two textures come with full permissions. You can download them to your computer and use them as reference to build your own. The only limitation you'll have here is the layout.
 
