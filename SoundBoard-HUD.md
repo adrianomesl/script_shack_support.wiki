@@ -40,9 +40,13 @@ The HUD object itself comes with 'copy' and 'modify' permissions so you can edit
 
 The package you receive when you buy the product includes two textures: 
 
-  1. **sound_board_uv_layout**. The UV layout of the buttons area. 
+  1. **sound_board_uv_layout**. The UV layout of the buttons area.
+
+    https://scriptshack.net/common/img/docs/sound_board/sound_board-uv_layout.png
 
   2. **sound_board_texture**. The default texture. 
+
+    https://scriptshack.net/common/img/docs/sound_board/sound_board-texture.png
 
 These two textures come with full permissions. You can download them to your computer and use them as reference to build your own. The only limitation you'll have here is the layout.
 
