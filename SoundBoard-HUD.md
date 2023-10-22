@@ -28,11 +28,23 @@ Transparency of the area behind the buttons.
 
 The HUD has four pages from 1 to 4. Each page has up to 8 buttons. In the notecard we assign sounds to each button of each page as follows: 
 
-  1 = Emote#<sound>
+  1 = Emote#some-sound
 
   * **Emote**. The emote is said in nearby chat along the sound. This should be 
 
-  * **<sound>**. This is the name of a sound inside the HUD's inventory or the UUID of any sound.
+  * **some-sound**. This is the name of a sound inside the HUD's contents or the UUID of any sound.
+
+## Personalizing the HUD
+
+The HUD object itself comes with 'copy' and 'modify' permissions so you can edit it to customize it's look
+
+The package you receive when you buy the product includes two textures: 
+
+  1. **sound_board_uv_layout**. The UV layout of the buttons area. 
+
+  2. **sound_board_texture**. The default texture. 
+
+These two textures come with full permissions. You can download them to your computer and use them as reference to build your own. The only limitation you'll have here is the layout.
 
 # What's next?
 
