@@ -38,7 +38,7 @@ The HUD has four pages from 1 to 4. Each page has up to 8 buttons. In the noteca
 
 The HUD object itself comes with 'copy' and 'modify' permissions so you can edit it to customize it's look
 
-The package you receive when you buy the product includes two textures: 
+The package you receive when you buy the product includes two textures. These two textures come with full permissions. You can download them to your computer and use them as reference to build your own. The only limitation you'll have here is the layout.
 
   1. **sound_board_uv_layout**. The UV layout of the buttons area.
 
@@ -50,9 +50,14 @@ This is the layout of one single page of buttons. This file is not to be applied
 
 ![HUD texture ready to be applied](https://scriptshack.net/common/img/docs/sound_board/sound_board-texture.png)
 
-As you see here, the 
+As you see here, the HUD uses a single texture for all the four pages. The pages in the texture are arranges as follows: 
 
-These two textures come with full permissions. You can download them to your computer and use them as reference to build your own. The only limitation you'll have here is the layout.
+    1   2
+    3   4
+
+The good thing about this approach is that we can have different color combinations for each page to make it easier to identify.
+If we are not going to be changing the sounds assigned to each button we can even put a short text in the buttons to make it even easier to know what's where. 
+Also, although the areas are square, we can draw round buttons... anyway go crazy and enjoy!
 
 # What's next?
 
