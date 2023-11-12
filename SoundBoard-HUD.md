@@ -30,7 +30,7 @@ The HUD has four pages from 1 to 4. Each page has up to 8 buttons. In the noteca
 
   1 = Emote#some-sound
 
-  * **1 =**. This means that the sound is going to be assigned to slot #1 in the corresponding page.
+  * **1 =** This means that the sound is going to be assigned to slot #1 in the corresponding page.
 
   * **Emote**. The emote is said in nearby chat along the sound. Please, read more about this below under **How to setup emotes**.
 
@@ -38,7 +38,7 @@ The HUD has four pages from 1 to 4. Each page has up to 8 buttons. In the noteca
 
 ## How to setup emotes
 
-There are two ways to setup emotes. 
+There are two ways to setup emotes: **Emote form** and **Sentence form**; as explained below:
 
 ### Emote form
 
