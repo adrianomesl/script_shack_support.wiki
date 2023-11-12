@@ -30,9 +30,33 @@ The HUD has four pages from 1 to 4. Each page has up to 8 buttons. In the noteca
 
   1 = Emote#some-sound
 
-  * **Emote**. The emote is said in nearby chat along the sound. This should be 
+  * **1 =**. This means that the sound is going to be assigned to slot #1 in the corresponding page.
+
+  * **Emote**. The emote is said in nearby chat along the sound. Please, read more about this below under **How to setup emotes**.
 
   * **some-sound**. This is the name of a sound inside the HUD's contents or the UUID of any sound.
+
+## How to setup emotes
+
+There are two ways to setup emotes. 
+
+### Emote form
+
+The emote form says the text as if we had typed "/me text".
+This is the default form so all we need to do is type the emote sentence like this: 
+
+    3 = gives a rapturous ovation#79544230-6954-be97-085d-34d1e692bb78
+
+It is a good idea to type these sentences in third person.
+
+### Sentence form
+
+The sentence form says the text as if we had typed normally in a conversation.
+To use this form we need to prefix the sentence with a **:**, like this:
+
+    1 = : ♬♬ Badum Tss ♬♬#7b9a0928-b70a-a0c8-208e-f9c2b7754f04
+
+Note the **:** between **=** and the first **♬**.
 
 ## Personalizing the HUD
 
