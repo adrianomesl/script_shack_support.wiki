@@ -28,7 +28,9 @@ Transparency of the area behind the buttons.
 
 The HUD has four pages from 1 to 4. Each page has up to 8 buttons. In the notecard we assign sounds to each button of each page as follows: 
 
-  1 = Emote#some-sound
+  Slot-Number = Emote **#** sound-name/uuid
+
+  For example: 1 = Emote**#**some-sound
 
   * **1 =** This means that the sound is going to be assigned to slot #1 in the corresponding page.
 
