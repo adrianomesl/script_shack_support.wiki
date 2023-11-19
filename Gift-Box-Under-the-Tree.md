@@ -34,7 +34,8 @@ Each gift box is meant to give its content and/or pay money to one specific indi
 
 ### How to obtain an avatar's UUID
 
-Open the avatar's profile and follow the guide shown in the image below: 
+Open the avatar's profile and follow the guide shown in the image below from two of the most popular viewers: Linden Lab and Firestorm.
+Other viewers may present this differently.
 
 ![HUD texture ready to be applied](https://scriptshack.net/common/img/docs/general/agent_info.png)
 
