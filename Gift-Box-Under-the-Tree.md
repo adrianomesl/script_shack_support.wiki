@@ -13,6 +13,8 @@ Any box having this script inside will:
 
 The script is also capable of hiding/showing specific faces of an object depending on the box being **open** or **closed**. This allows you to implement a simple open/close illusion while keeping the mesh as low as 1 LI.
 
+**This script will work on any object: a simple prim or a fancy mesh object**.
+
 ## Configuration
 
 **`ShowWhenClosed`: `CSV(<integer>)` - Default `<empty>`**. A comma separated list of face numbers that should be visible when the box is in the **closed** state.
@@ -22,4 +24,12 @@ The script is also capable of hiding/showing specific faces of an object dependi
 **`GiveMoneyAmount`: `<integer>` - Default `0`**. An integer number indicating the amount of Lindend Dollars to be paid to the recipient(*1).
 
 Giving money requires debit permission to be granted to the object. If you set an amount greater than zero, you will see a debit permission grant request popup. You must grant the permission for the money to be taken from your balance and given to the recipient.
+
+# What's next?
+
+**We are here to help**. Use the [Contact](https://github.com/adrianomesl/script_shack_support/wiki/Contact) page to learn how to get support.
+
+## Was this page helpful? 
+
+If this page was not helpful enough or it's out of date; please let us know; **we want to make it better!**.
 
