@@ -50,6 +50,10 @@ This is the default form so all we need to do is type the emote sentence like th
     3 = gives a rapturous ovation#79544230-6954-be97-085d-34d1e692bb78
 
 It is a good idea to type these sentences in third person.
+Suppose the avatar's name is `Adrian`; The setting above will output the following when the sound is played:
+
+    Adrian gives a rapturous ovation
+
 
 ### Sentence form
 
@@ -59,6 +63,13 @@ To use this form we need to prefix the sentence with a **:**, like this:
     1 = : ♬♬ Badum Tss ♬♬#7b9a0928-b70a-a0c8-208e-f9c2b7754f04
 
 Note the **:** between **=** and the first **♬**.
+
+The setting above will ouput the following:
+
+    Adrian : ♬♬ Badum Tss ♬♬
+
+Note the colons (:) in this case.
+
 
 ## Personalizing the HUD
 
