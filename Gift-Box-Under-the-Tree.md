@@ -25,6 +25,19 @@ The script is also capable of hiding/showing specific faces of an object dependi
 
 Giving money requires debit permission to be granted to the object. If you set an amount greater than zero, you will see a debit permission grant request popup. You must grant the permission for the money to be taken from your balance and given to the recipient.
 
+## Setting the recipient
+
+Each gift box is meant to give its content and/or pay money to one specific individual only. For this you need to specify the recipient's UUID in the box's description field, as shown in the image below.
+
+
+<< image here >>
+
+### How to obtain an avatar's UUID
+
+Open the avatar's profile and follow the guide shown in the image below: 
+
+<< image here >>
+
 # What's next?
 
 **We are here to help**. Use the [Contact](https://github.com/adrianomesl/script_shack_support/wiki/Contact) page to learn how to get support.
