@@ -36,7 +36,7 @@ Each gift box is meant to give its content and/or pay money to one specific indi
 
 Open the avatar's profile and follow the guide shown in the image below: 
 
-<< image here >>
+![HUD texture ready to be applied](https://scriptshack.net/common/img/docs/general/agent_info.png)
 
 # What's next?
 
