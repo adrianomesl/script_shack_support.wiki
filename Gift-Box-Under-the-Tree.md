@@ -15,11 +15,11 @@ The script is also capable of hiding/showing specific faces of an object dependi
 
 ## Configuration
 
-`ShowWhenClosed`: `CSV(<integer>)` - **Default** `<empty>`. A comma separated list of face numbers that should be visible when the box is in the **closed** state.
+**`ShowWhenClosed`: `CSV(<integer>)` - Default `<empty>`**. A comma separated list of face numbers that should be visible when the box is in the **closed** state.
 
-`ShowWhenOpen`: `CSV(<integer>)` - **Default** `<empty>`. A comma separated list of face numbers that should be visible when the box is in the **open** state.
+**`ShowWhenOpen`: `CSV(<integer>)` - Default `<empty>`**. A comma separated list of face numbers that should be visible when the box is in the **open** state.
 
-`GiveMoneyAmount`: `<integer>` - **Default** `0`. An integer number indicating the amount of Lindend Dollars to be paid to the recipient(*1).
+**`GiveMoneyAmount`: `<integer>` - Default `0`**. An integer number indicating the amount of Lindend Dollars to be paid to the recipient(*1).
 
 Giving money requires debit permission to be granted to the object. If you set an amount greater than zero, you will see a debit permission grant request popup. You must grant the permission for the money to be taken from your balance and given to the recipient.
 
