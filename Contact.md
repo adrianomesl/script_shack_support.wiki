@@ -2,12 +2,10 @@ Contact Information for Script Shack {sng}'s customers
 
 ## Contact person: AdrianOme Resident
 
-  * Contact him directly in-world (if he's online).
-  * Send him a notecard through inventory offer.
-  * Drop a notecard insde the mail box located in AdrianO's store at ground level (see SLURL below).
+  * Contact directly in-world if online.
+  * Send a notecard through inventory offer.
+  * Drop a notecard inside the mail box located at the main store building (see SLURL below).
 
 ## In-world locations
 
-  * Script Shack {sng}- The shack: http://maps.secondlife.com/secondlife/Vacit/45/175/3001
-
-  * AdrianO's store: http://maps.secondlife.com/secondlife/Vacit/60/173/72
+  * Script Shack {sng} - http://maps.secondlife.com/secondlife/Vacit/60/173/72
