@@ -1,0 +1,25 @@
+**Gift Box Under the Tree** is an unpacker script designed for a very specific use case, as described below:
+
+_You want to give gifts to one or more people, so you set up a tree in your home and lay out gift boxes under it. Each box has a name tag indicating who is the intended recipient. People will come to your home to visit and they will be surprised with a gift waiting for them_.
+
+The thing to note about this scenario is that the script is NO-TRANSFERABLE, so you **can not** give the boxes away with this script. **You have to rez the box in your home and let recipients come to grab the gifts**. 
+
+## Features
+
+Any box having this script inside will: 
+
+  * Give all its content to one specific recipient; specified by avatar key.
+  * Give a specified amount of money to the recipient as alternative or in addition to the gift.
+
+The script is also capable of hiding/showing specific faces of an object depending on the box being **open** or **closed**. This allows you to implement a simple open/close illusion while keeping the mesh as low as 1 LI.
+
+## Configuration
+
+`ShowWhenClosed`: `CSV(<integer>)` - **Default** `<empty>`. A comma separated list of face numbers that should be visible when the box is in the **closed** state.
+
+`ShowWhenOpen`: `CSV(<integer>)` - **Default** `<empty>`. A comma separated list of face numbers that should be visible when the box is in the **open** state.
+
+`GiveMoneyAmount`: `<integer>` - **Default** `0`. An integer number indicating the amount of Lindend Dollars to be paid to the recipient(*1).
+
+Giving money requires debit permission to be granted to the object. If you set an amount greater than zero, you will see a debit permission grant request popup. You must grant the permission for the money to be taken from your balance and given to the recipient.
+
