@@ -30,7 +30,7 @@ Giving money requires debit permission to be granted to the object. If you set a
 Each gift box is meant to give its content and/or pay money to one specific individual only. For this you need to specify the recipient's UUID in the box's description field, as shown in the image below.
 
 
-<< image here >>
+![HUD texture ready to be applied](https://scriptshack.net/common/img/docs/general/object_description.png)
 
 ### How to obtain an avatar's UUID
 
