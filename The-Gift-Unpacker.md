@@ -8,21 +8,7 @@ The thing to note about this scenario is that the script is NO-TRANSFERABLE, so 
 
 You can use this script on any box: a prim, a simple mesh object or a mesh object with an open and a close state based on faces that show/hide.
 
-## Hold and Unpack
-
-_You want to put gifts inside a box and give away the gift box itself_.
-
-The `Hold and Upack` gift comes with an animation that puts the wearer of the box in a pose where they are looking at the box in their hands. Touching the box will unpack the gifts it contains.
-
-### Copy and Transfer
-
-The Hold and Unpack script and the animation that come with it are Copy/Transfer. This means that you can create as many copies of them as you want, put them inside your own hand-held boxes and give them away; **BUT: Make sure to set the permissions to Copy only when you put them inside a box** These are NOT meant to be given away with transfer permission.
-We only provide support to **Script Shack {sng} direct customers**.
-
-**ATTENTION: Script Shack {sng} is NOT granting you permission to re-sell the script nor the animation. If you do sell any of these things in any form, you are on your own. Script Shack {sng} won't provide any kind of support under this circumstance.**
-
-
-## Features
+### Features
 
 Any box having this script inside will: 
 
@@ -39,7 +25,7 @@ On the image below we can see an example of such an object. On the first frame w
 Gift Box Under the Tree is designed to work with this object. In the following section: **Configuration**, you will learn how to set up the configuration options to make this work.
 
 
-## Configuration
+### Configuration
 
 **`ShowWhenClosed`: `CSV(<integer>)` - Default `<empty>`**. A comma separated list of face numbers that should be visible when the box is in the **closed** state.
 
@@ -49,19 +35,36 @@ Gift Box Under the Tree is designed to work with this object. In the following s
 
 Giving money requires debit permission to be granted to the object. If you set an amount greater than zero, you will see a debit permission grant request popup. You must grant the permission for the money to be taken from your balance and given to the recipient.
 
-## Setting the recipient
+#### Setting the recipient
 
 Each gift box is meant to give its content and/or pay money to one specific individual only. For this you need to specify the recipient's UUID in the box's description field, as shown in the image below.
 
 
 ![HUD texture ready to be applied](https://scriptshack.net/common/img/docs/general/object_description.png)
 
-### How to obtain an avatar's UUID
+#### How to obtain an avatar's UUID
 
 Open the avatar's profile and follow the guide shown in the image below from two of the most popular viewers: Linden Lab and Firestorm.
 Other viewers may present this differently.
 
 ![HUD texture ready to be applied](https://scriptshack.net/common/img/docs/general/agent_info.png)
+
+## Hold and Unpack
+
+_You want to put gifts inside a box and give away the gift box itself_.
+
+The `Hold and Upack` gift comes with an animation that puts the wearer of the box in a pose where they are looking at the box in their hands. Touching the box will unpack the gifts it contains.
+
+### Copy and Transfer
+
+The Hold and Unpack script and the animation that come with it are Copy/Transfer. This means that you can create as many copies of them as you want, put them inside your own hand-held boxes and give them away; **BUT: Make sure to set the permissions to Copy only when you put them inside a box** These are NOT meant to be given away with transfer permission.
+We only provide support to **Script Shack {sng} direct customers**.
+
+> [!CAUTION]
+> Script Shack {sng} is NOT granting you permission to re-sell the script nor the animation.
+> If you do sell any of these things in any form, you are on your own.
+> Script Shack {sng} won't provide any kind of support under this circumstance</span>**.
+
 
 # What's next?
 
