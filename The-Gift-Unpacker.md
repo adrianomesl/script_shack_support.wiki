@@ -1,6 +1,6 @@
 **The Gift Unpacker** are two unpacking scripts designed for two very specific use cases, as described below:
 
-**Gift Box Under the Tree**
+## Rez and Unpack
 
 _You want to give gifts to one or more people, so you set up a tree in your home and lay out gift boxes under it. Each box has a name tag indicating who is the intended recipient. People will come to your home to visit and they will be surprised with a gift waiting for them_.
 
@@ -8,9 +8,18 @@ The thing to note about this scenario is that the script is NO-TRANSFERABLE, so 
 
 You can use this script on any box: a prim, a simple mesh object or a mesh object with an open and a close state based on faces that show/hide.
 
-**Hold and Unpack**
+## Hold and Unpack
 
+_You want to put gifts inside a box and give away the gift box itself_.
 
+The `Hold and Upack` gift comes with an animation that puts the wearer of the box in a pose where they are looking at the box in their hands. Touching the box will unpack the gifts it contains.
+
+### Copy and Transfer
+
+The Hold and Unpack script and the animation that come with it are Copy/Transfer. This means that you can create as many copies of them as you want, put them inside your own hand-held boxes and give them away; **BUT: Make sure to set the permissions to Copy only when you put them inside a box** These are NOT meant to be given away with transfer permission.
+We only provide support to **Script Shack {sng} direct customers**.
+
+**ATTENTION: Script Shack {sng} is NOT granting you permission to re-sell the script nor the animation. If you do sell any of these things in any form, you are on your own. Script Shack {sng} won't provide any kind of support under this circumstance.**
 
 
 ## Features
