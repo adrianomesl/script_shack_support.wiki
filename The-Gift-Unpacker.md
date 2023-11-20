@@ -2,9 +2,9 @@
 
 # Rez and Unpack
 
-_You want to give gifts to one or more people, so you set up a tree in your home and lay out gift boxes under it. Each box has a name tag indicating who is the intended recipient. People will come to your home to visit and they will be surprised with a gift waiting for them_.
+_You want to give gifts to one or more people, so you organize a gathering at your place and lay out gift boxes for visitors to find them. Each box has a name tag indicating who is the intended recipient. People will come to your place be surprised with a gift waiting for them_.
 
-The thing to note about this scenario is that the script is NO-TRANSFERABLE, so you **can not** give the boxes away with this script. **You have to rezz the box in your home and let recipients come to grab the gifts**.
+The thing to note about this scenario is that the script is NO-TRANSFERABLE, so you **can NOT** give the boxes away with this script. **You have to rez the box at your place and let recipients come to grab the gifts**.
 
 You can use this script on any box: a prim, a simple mesh object or a mesh object with an open and a close state based on faces that show/hide.
 
@@ -22,7 +22,7 @@ On the image below we can see an example of such an object. On the first frame w
 ![HUD texture ready to be applied](https://scriptshack.net/common/img/docs/giftbox-under-the-tree/two-states-box.png)
 
 
-Gift Box Under the Tree is designed to work with this object. In the following section: **Configuration**, you will learn how to set up the configuration options to make this work.
+**Rez and Unpack** is designed to work with this kind of objects. In the following section: **Configuration**, you will learn how to set up the configuration options to make this work.
 
 
 ## Configuration
