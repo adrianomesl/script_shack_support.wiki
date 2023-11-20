@@ -14,8 +14,11 @@ Any box having this script inside will:
   * Give a specified amount of money to the recipient as alternative or in addition to the gift.
 
 The script is also capable of hiding/showing specific faces of an object depending on the box being **open** or **closed**. 
+On the image below we can see an example of such an object. On the first frame we see the full model whee all the faces are visible. The second frame has the faces corresponding to the open position hidden and, finally, the third frame shows the faces corresponding to the closed position hidden.
 
 ![HUD texture ready to be applied](https://scriptshack.net/common/img/docs/giftbox-under-the-tree/two-states-box.png)
+
+Gift Box Under the Tree is designed to work with this object. In the following section: **Configuration**, you will learn how to set up the configuration options to make this work.
 
 
 ## Configuration
