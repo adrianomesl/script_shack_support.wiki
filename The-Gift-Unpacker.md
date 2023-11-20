@@ -55,6 +55,8 @@ _You want to put gifts inside a box and give away the gift box itself_.
 
 The `Hold and Upack` gift comes with an animation that puts the wearer of the box in a pose where they are looking at the box in their hands. Touching the box will unpack the gifts it contains.
 
+You can use this script on any box: a prim or a mesh object; just make sure the size of the object is adequate to be held on a hand.
+
 ## Copy and Transfer
 
 The Hold and Unpack script and the animation that come with it are Copy/Transfer. This means that you can create as many copies of them as you want, put them inside your own hand-held boxes and give them away; **BUT: Make sure to set the permissions to Copy only when you put them inside a box** These are NOT meant to be given away with transfer permission.
