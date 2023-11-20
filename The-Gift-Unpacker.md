@@ -1,4 +1,4 @@
-**The Gift Unpacker** are two unpacking scripts designed for two very specific use cases, as described below:
+**The Gift Unpacker** are two unpacking scripts designed for two very specific use cases as described in this document under **Rez and Unpack** and **Hold and Unpack**.
 
 # Rez and Unpack
 
