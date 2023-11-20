@@ -2,7 +2,9 @@
 
 _You want to give gifts to one or more people, so you set up a tree in your home and lay out gift boxes under it. Each box has a name tag indicating who is the intended recipient. People will come to your home to visit and they will be surprised with a gift waiting for them_.
 
-The thing to note about this scenario is that the script is NO-TRANSFERABLE, so you **can not** give the boxes away with this script. **You have to rez the box in your home and let recipients come to grab the gifts**. 
+The thing to note about this scenario is that the script is NO-TRANSFERABLE, so you **can not** give the boxes away with this script. **You have to rez the box in your home and let recipients come to grab the gifts**.
+
+You can use this script on any box: a prim, a simple mesh object or a mesh object with an open and a close state based on faces that show/hide.
 
 ## Features
 
@@ -11,9 +13,10 @@ Any box having this script inside will:
   * Give all its content to one specific recipient; specified by avatar key.
   * Give a specified amount of money to the recipient as alternative or in addition to the gift.
 
-The script is also capable of hiding/showing specific faces of an object depending on the box being **open** or **closed**. This allows you to implement a simple open/close illusion while keeping the mesh as low as 1 LI.
+The script is also capable of hiding/showing specific faces of an object depending on the box being **open** or **closed**. 
 
-**This script will work on any object: a simple prim or a fancy mesh object**.
+![HUD texture ready to be applied](https://scriptshack.net/common/img/docs/giftbox-under-the-tree/two-states-box.png)
+
 
 ## Configuration
 
