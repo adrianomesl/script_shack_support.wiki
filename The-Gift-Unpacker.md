@@ -1,10 +1,17 @@
-**Gift Box Under the Tree** is an unpacker script designed for a very specific use case, as described below:
+**The Gift Unpacker** are two unpacking scripts designed for two very specific use cases, as described below:
+
+**Gift Box Under the Tree**
 
 _You want to give gifts to one or more people, so you set up a tree in your home and lay out gift boxes under it. Each box has a name tag indicating who is the intended recipient. People will come to your home to visit and they will be surprised with a gift waiting for them_.
 
-The thing to note about this scenario is that the script is NO-TRANSFERABLE, so you **can not** give the boxes away with this script. **You have to rez the box in your home and let recipients come to grab the gifts**.
+The thing to note about this scenario is that the script is NO-TRANSFERABLE, so you **can not** give the boxes away with this script. **You have to rezz the box in your home and let recipients come to grab the gifts**.
 
 You can use this script on any box: a prim, a simple mesh object or a mesh object with an open and a close state based on faces that show/hide.
+
+**Hold and Unpack**
+
+
+
 
 ## Features
 
