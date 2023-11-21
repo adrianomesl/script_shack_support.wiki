@@ -65,7 +65,7 @@ We only provide support to **Script Shack {sng} direct customers**.
 > [!CAUTION]
 > Script Shack {sng} is NOT granting you permission to re-sell the script nor the animation.
 > If you do sell any of these things in any form, you are on your own.
-> Script Shack {sng} won't provide any kind of support under this circumstance</span>**.
+> Script Shack {sng} won't provide any kind of support under this circumstance**.
 
 
 # What's next?
