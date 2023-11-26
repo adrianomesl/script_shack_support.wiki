@@ -25,8 +25,13 @@ Withdrawals are dialog based. The recipient needs to select an amount from the p
 
 ## Withdrawal options
 
-Any person other than the box owner, when they touch the box they receive the withdrawal dialog with **up to twelve** buttons (depending on the balance amount there can be less than twelve buttons).
-The highest value button has the amount set in the settings variable `MaximumWithdrawal`. Each following button will have half the value until either there are twelve buttons **or** the `MinimumWithdrawal` amount is reached.
+Withdrawal options are calculated by starting at the maximum amount and dividing by 2 until one of the following two conditions are reached:
+
+  * The amount is smaller than MinimumWithdrawal
+  * The number of options is twelve (only up to twelve buttons will be displayed)
+
+A maximum amount of 1000 will generate the following withdrawal options: **1000, 500, 250, 125, 62, 31 and 15**. 
+In order for all twelve buttons to show up the maximum amount and the balance should have to be 20480. Anything less will always use less than twelve buttons.
 
 # What's next?
 
