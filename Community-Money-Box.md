@@ -25,9 +25,9 @@ Withdrawals are dialog based. The recipient needs to select an amount from the p
 
 ## Withdrawal options
 
-Withdrawal options are calculated by starting at the maximum amount and dividing by 2 until one of the following two conditions are reached:
+Withdrawal options are calculated by starting at the `MaximumWithdrawal` amount and dividing by 2 until one of the following two conditions are reached:
 
-  * The amount is smaller than MinimumWithdrawal
+  * The amount is smaller than `MinimumWithdrawal`
   * The number of options is twelve (only up to twelve buttons will be displayed)
 
 A maximum amount of 1000 will generate the following withdrawal options: **1000, 500, 250, 125, 62, 31 and 15**. 
