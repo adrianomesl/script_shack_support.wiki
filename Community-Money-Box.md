@@ -17,12 +17,16 @@
 
 Withdrawals are dialog based. The recipient needs to select an amount from the presents. We can configure the minimum and the maximum of these buttons. The intermediate options are calculated based on the current balance and the values of the following settings.
 
-**`MinimumWidthdrawal`: `<integer>` - Default `10`**. The minimum amount allowed for withdrawal in a single operation.
+**`MinimumWithdrawal`: `<integer>` - Default `10`**. The minimum amount allowed for withdrawal in a single operation.
 
-**`MaximumWidthdrawal`: `<integer>` - Default `1000`**. The maximum amount allowed for withdrawal in a single operation.
+**`MaximumWithdrawal`: `<integer>` - Default `1000`**. The maximum amount allowed for withdrawal in a single operation.
 
 **`InitialBalance`: `<integer>` - Default `0`**. When the script is restarted for any reason, the default balance is set to this value. If nothing is given here, the balance will be set to 0 $L.
 
+## Withdrawal options
+
+Any person other than the box owner, when they touch the box they receive the withdrawal dialog with **up to twelve** buttons (depending on the balance amount there can be less than twelve buttons).
+The highest value button has the amount set in the settings variable `MaximumWithdrawal`. Each following button will have half the value until either there are twelve buttons **or** the `MinimumWithdrawal` amount is reached.
 
 # What's next?
 
