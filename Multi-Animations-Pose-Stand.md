@@ -58,7 +58,26 @@ The Lamp included in the package uses face `0` for this purpose.
 
 `LightOn` and `LightOff` are identical in the number and name of the properties, the only difference is when they are applied to the lamp, therefore we are going to describe the properties once.
 
+**LampColorHex** <hex> - Default FFFFFF (white)
+An hexadecimal RGB color to be 
 
+**LightTexture**
+
+**ColorAlpha**
+
+
+The reminding settings map to the light feature parameters present on a prim. We are not going to explain what each property does. What I recommend is to edit these values manually until you are happy with them, finally copy them to the notecard.
+
+
+LightIntensity = 1.0
+LightRadius = 10.0
+LightFalloff = 0.75
+
+LightFov = 2.3
+LightFocus = 0.00
+LightAmbience = 0.00
+
+GlowIntensity = 0.2
 
 ## How to extract the script to use on other objects?
 
