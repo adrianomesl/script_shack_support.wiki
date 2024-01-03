@@ -45,11 +45,11 @@ A Lamp is configured via a notecard. The settings are grouped in the following s
 
 #### [General]
 
-**Zone** <integer>(1|2|3|4) - Default 1
+**Zone** integer(1|2|3|4) - Default 1
 
 Assigns the lamp to one of the four available light zones. When one of the light switches on the stand are turned on; all the lamps assigned to the zone will be turned on.
 
-**LightFace** <integer> - Default 0
+**LightFace** integer - Default 0
 
 We can change the texture and color of one face from the lamp when it goes on and off. This helps to make the lamps more interesting.
 The Lamp included in the package uses face `0` for this purpose.
@@ -58,32 +58,32 @@ The Lamp included in the package uses face `0` for this purpose.
 
 `LightOn` and `LightOff` are identical in the number and name of the properties, the only difference is when they are applied to the lamp, therefore we are going to describe the properties once.
 
-**LampColorHex** <hex> - Default FFFFFF (white)
+**LampColorHex** hex - Default FFFFFF (white)
 An hexadecimal RGB color to be 
 
-**LightTexture** <key> - Default null
+**LightTexture** key - Default null
 If a texture key is specified, the texture is applied as projector. If this is left null, the whole prim will emit light in all directions. 
 
 Note that projectors require Advanced Lighting Mode enabled. If your hardware doesn't support ALM the projector won't have any effect.
 
-**ColorAlpha** <float> - Default 1.0
+**ColorAlpha** float - Default 1.0
 This color is applied to the light face as well as the emitted light.
 
 The reminding settings map to the light feature parameters present on a prim. We are not going to explain what each property does. What I recommend is to edit these values manually until you are happy with them, finally copy them to the notecard.
 
-**LightIntensity** <float>
+**LightIntensity** float
 
-**LightRadius** <float>
+**LightRadius** float
 
-**LightFalloff** <float>
+**LightFalloff** float
 
-**LightFov** <float>
+**LightFov** float
 
-**LightFocus** <float>
+**LightFocus** float
 
-**LightAmbience** <float>
+**LightAmbience** float
 
-**GlowIntensity** <float>
+**GlowIntensity** float
 
 ## How to extract the script to use on other objects?
 
