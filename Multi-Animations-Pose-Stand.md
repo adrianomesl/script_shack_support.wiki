@@ -33,9 +33,31 @@ The order here is important, we must make sure that the face numbers are set in 
 
 ## The Lamp 
 
-A lamp in the context of Multi Animations Pose Stand is any object running the provided `lamp` script. Each lamp must have its own configuration file where we can specify the properties of the light when the lamp is on and when it is off; as well as the face that we want to be treated as the light source. 
+A lamp in the context of Multi Animations Pose Stand is any object running the provided `lamp` script. Each lamp must have its own configuration file where we can specify the properties of the light when the lamp is on and when it is off; as well as the face that we want to be treated as the light source.
 
 ### Configure the Lamp
+
+A Lamp is configured via a notecard. The settings are grouped in the following sections:
+
+    [General]
+    [LightOn]
+    [LightOff]
+
+#### [General]
+
+**Zone** <integer>(1|2|3|4) - Default 1
+
+Assigns the lamp to one of the four available light zones. When one of the light switches on the stand are turned on; all the lamps assigned to the zone will be turned on.
+
+**LightFace** <integer> - Default 0
+
+We can change the texture and color of one face from the lamp when it goes on and off. This helps to make the lamps more interesting.
+The Lamp included in the package uses face `0` for this purpose.
+
+#### [LightOn] and [LightOff]
+
+`LightOn` and `LightOff` are identical in the number and name of the properties, the only difference is when they are applied to the lamp, therefore we are going to describe the properties once.
+
 
 
 ## How to extract the script to use on other objects?
