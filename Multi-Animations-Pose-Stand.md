@@ -16,7 +16,7 @@ Since version `2.0.0` the stand includes four light switches; each of which can 
 
 The switches don't check for the existence of lamps, they just broadcast an on/off signal which will captured by the lamps if there are any.
 
-### Configure the stand
+### Configure the Stand
 
 The only thing we need to specify for the stand is which faces from the object are going to be used for each of the six touchable areas: 
 
@@ -34,6 +34,9 @@ The order here is important, we must make sure that the face numbers are set in 
 ## The Lamp 
 
 A lamp in the context of Multi Animations Pose Stand is any object running the provided `lamp` script. Each lamp must have its own configuration file where we can specify the properties of the light when the lamp is on and when it is off; as well as the face that we want to be treated as the light source. 
+
+### Configure the Lamp
+
 
 ## How to extract the script to use on other objects?
 
