@@ -61,23 +61,29 @@ The Lamp included in the package uses face `0` for this purpose.
 **LampColorHex** <hex> - Default FFFFFF (white)
 An hexadecimal RGB color to be 
 
-**LightTexture**
+**LightTexture** <key> - Default null
+If a texture key is specified, the texture is applied as projector. If this is left null, the whole prim will emit light in all directions. 
 
-**ColorAlpha**
+Note that projectors require Advanced Lighting Mode enabled. If your hardware doesn't support ALM the projector won't have any effect.
 
+**ColorAlpha** <float> - Default 1.0
+This color is applied to the light face as well as the emitted light.
 
 The reminding settings map to the light feature parameters present on a prim. We are not going to explain what each property does. What I recommend is to edit these values manually until you are happy with them, finally copy them to the notecard.
 
+**LightIntensity** <float>
 
-LightIntensity = 1.0
-LightRadius = 10.0
-LightFalloff = 0.75
+**LightRadius** <float>
 
-LightFov = 2.3
-LightFocus = 0.00
-LightAmbience = 0.00
+**LightFalloff** <float>
 
-GlowIntensity = 0.2
+**LightFov** <float>
+
+**LightFocus** <float>
+
+**LightAmbience** <float>
+
+**GlowIntensity** <float>
 
 ## How to extract the script to use on other objects?
 
