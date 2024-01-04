@@ -54,6 +54,12 @@ Assigns the lamp to one of the four available light zones. When one of the light
 We can change the texture and color of one face from the lamp when it goes on and off. This helps to make the lamps more interesting.
 The Lamp included in the package uses face `0` for this purpose.
 
+**HideOnStand** (yes|no) - Default yes
+
+When this variable is set to `yes` the lamp will hide when the avatar leaves the stand and show up again when an avatar sits in the stand.
+This helps to keep the environment uncluttered when the stand is not used.
+If you like how the lamps look around the stand, set this to `no` so they are always visible.
+
 #### [LightOn] and [LightOff]
 
 `LightOn` and `LightOff` are identical in the number and name of the properties, the only difference is when they are applied to the lamp, therefore we are going to describe the properties once.
