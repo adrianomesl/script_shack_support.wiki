@@ -1,4 +1,4 @@
-Multi Animations Pose Stand is a script that allows you to have all your own day to day AO animations easily accessible so you can watch your avatar from all angles while it moves.
+Multi Animations Stand is a script that allows you to have all your own day to day AO animations easily accessible so you can watch your avatar from all angles while it moves.
 
 ## The Stand
 
@@ -33,7 +33,7 @@ The order here is important, we must make sure that the face numbers are set in 
 
 ## The Lamp 
 
-A lamp in the context of Multi Animations Pose Stand is any object running the provided `lamp` script. Each lamp must have its own configuration file where we can specify the properties of the light when the lamp is on and when it is off; as well as the face that we want to be treated as the light source.
+A lamp in the context of Multi Animations Stand is any object running the provided `lamp` script. Each lamp must have its own configuration file where we can specify the properties of the light when the lamp is on and when it is off; as well as the face that we want to be treated as the light source.
 
 ### Configure the Lamp
 
