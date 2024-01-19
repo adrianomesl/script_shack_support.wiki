@@ -59,5 +59,23 @@ Wherever we want to add a line break we need to inject the sequence `\n`. For ex
 
 These `\n` sequences will be replaced by actual line brakes and displayed properly to the recipient.
 
-## Add on
+## Add-on
+
+### Introduction
+
+As it is customary at **Script Shack {sng}**, the package includes a ready-to-use gadget that we can rez, configure and start using quick. This gadget is purposefully simple: it's just a box.
+
+A gadget that is used to receive and forward messages however allows for some cook things added to it such as light indicators and other decorative components. These things however would require some scripting to work. If this logic was embedded in the main script it would limit its customization options.
+
+For this reason I decided to allow customization via an add-on that can be linked to the box and provide all the extra cool stuff. 
+To allow the add-on to react to meaningful events a one-way communication occurs from the main script to all the linked children (the add-ons). Each children can have its own script that capture the messages and reacts accordingly.
+
+### Demo add-on script
+
+The simplest add-on script is one that says in chat all the messages received from the main script. This script is included in the package for further studying. 
+
+### Working add-on
+
+To make things more interesting, the package also includes a working fully-featured add-on that includes a decorative antenna and a set of light indicators.
+The add-on script is full-perms so it can also be used as reference to create our own custom add-ons.
 
