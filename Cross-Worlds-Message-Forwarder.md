@@ -44,6 +44,32 @@ The subject is composed of two parts separated by an ampersand. The fist part is
 
 The part after the ampersand is a comma separated list of aliases. If you remember from the `[Contacts]` section above, we define an alias for every single contact in our list; That is the alias we use here.
 
+Here's the included configuration file:
+
+    [General]
+
+    # How often to check for messages, in seconds
+    TimerTick = 60
+
+    # Comma separated list of authorized email addresses
+    ValidSenders = 
+
+    [Contacts]
+    # Use aliases to identify each contact and map them to in-world avatar UUID
+
+    adrianome = 7f4a16a7-ee86-4dc7-b9b7-38196574f6de
+
+    me = MY_OWN_AVATAR_UUID
+    mica = MICA_AVATAR_UUID
+    jan = JAN_AVATAR_UUID
+
+
+Based on this contacts list, if I wanted to send a message to *AdrianOme* the email subject would look something like this: 
+
+  A test message @adrianome
+
+Again, the part before the ampersand (in this case: *A test message*) is there only so we can identify the purposes of these messages when we look at them in our sent box... this text is discarded by the script.
+
 #### Body
 
 The body of the email is the message we want to send.
@@ -70,12 +96,9 @@ A gadget that is used to receive and forward messages however allows for some co
 For this reason I decided to allow customization via an add-on that can be linked to the box and provide all the extra cool stuff. 
 To allow the add-on to react to meaningful events a one-way communication occurs from the main script to all the linked children (the add-ons). Each children can have its own script that capture the messages and reacts accordingly.
 
-### Demo add-on script
-
-The simplest add-on script is one that says in chat all the messages received from the main script. This script is included in the package for further studying. 
-
 ### Working add-on
 
 To make things more interesting, the package also includes a working fully-featured add-on that includes a decorative antenna and a set of light indicators.
-The add-on script is full-perms so it can also be used as reference to create our own custom add-ons.
+The add-on script is full-perms so it can also be used as reference to create our own custom add-on.
+
 
