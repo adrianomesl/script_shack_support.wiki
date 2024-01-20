@@ -5,10 +5,12 @@ Cross Worlds Message Forwarder (CWMF) is a handy tool that allows us to forward 
 ### [General]
 
 **TimerTick** float - Default: 60
+
 This value determines how often will the script check for emails in the queue.
 By default it will check once ever 60 seconds.
 
 **ValidSenders** string - Default: (empty)
+
 We can add a layer of security by restricting the email address from which the script will process messages.
 
 ### [Contacts]
