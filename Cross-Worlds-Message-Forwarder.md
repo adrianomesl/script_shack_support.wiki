@@ -68,7 +68,7 @@ Based on this contacts list, if I wanted to send a message to *AdrianOme* the em
 
   A test message @adrianome
 
-Again, the part before the ampersand (in this case: *A test message*) is there only so we can identify the purposes of these messages when we look at them in our sent box... this text is discarded by the script.
+Again, the part before the ampersand (in this case: *A test message*) is there only so we can identify the purposes of these messages when we look at them in our sent box... **this text is discarded by the script**.
 
 #### Body
 
