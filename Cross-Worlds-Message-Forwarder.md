@@ -26,6 +26,12 @@ The **alias** is what we will use to target the corresponding avatar when we sen
 
 Once our message forwarder is rezzed an configured, including a contacts list; We can start sending offline messages by sending emails to the in-world object where our script is running.
 
+### Object's email address
+
+When the script enters the `running` state its email address is said to the owner. At any time, while the script is in `running` state, we can touch the object to get the email address again.
+
+**Please, be aware that an object's ID changes every time we rez it. Make sure to use the right email address when you send emails to it**.
+
 ### The email
 
 In our message we need to specify the recipients and the message. These messages are going to stay in our email history so we also want to have a way to easily identify them for future reference if needed.
