@@ -22,9 +22,42 @@ If `FallbackStreamIndex` is set to zero, then no fallback occurs; hence whatever
 
 When a user other than the parcel owner changes the station a timer is set to the value of this setting. Once elapsed the parcel music stream is set back to whatever `FallbackStreamIndex` is pointing.
 
-This setting is meant to automatically reset the music stream on a parcel where a tuner is set to public access, meaning that anyone in SL can change it.
+If this is set to zero, then the parcel stream does not automatically reset. Also note that regardless of the value of this setting; if `FallbackStreamIndex` is set to 0 then nothing will happen because there's not fallback station.
 
+**GrantMode** Enum(owner, group, list, public) - Default: public
+
+This setting gives the parcel owner full control over who can change the music.
+
+  * **owner**. Only the owner can set the music.
+  * **group**. Only the owner and users who are in the same group as the server.
+  * **list**. Only the owner and users listed under `[GrantList]`.
+  * **public**. Anyone who interacts with a tuner.
 
 ### [GrantList]
 
+This is where we can specify a list of users to whom we want to allow to change the parcel music.
+
+Only avatar UUIDs are recognized here and we must add one per line.
+
 ### [MusicStreams]
+
+A list of authorized music streams having the following form: 
+
+    Nice name = URL
+
+The **nice name** is what shows up in the tuner menu.
+The following Second Life Wiki page has a list of streams we can use: 
+
+https://wiki.secondlife.com/wiki/Music_streams
+
+The sever is shipped with the following list in the configuration file: 
+
+    Tropicalisima = http://23.237.150.178:8026/
+    Smooth Jazz = https://smoothjazz.cdnstream1.com/2585_128.mp3
+    Ohana Rock Club = http://ohana.digistream.info:10288/
+    808 Live Reggaecast = http://808.rastamusic.com/rastamusic.mp3
+    WHAT? Island = http://whatisland.macchiatomedia.org:8118/
+    Slow Radio = http://stream1.slowradio.com/
+    FM Country = http://sc3c-sjc.1.fm:7806/
+    All Ottos Baroque = https://cms.stream.publicradio.org/cms.mp3
+    1.FM - Always Christmas = http://sc-christmas.1.fm:8650/
