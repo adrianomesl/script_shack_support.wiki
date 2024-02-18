@@ -61,3 +61,8 @@ The sever is shipped with the following list in the configuration file:
     FM Country = http://sc3c-sjc.1.fm:7806/
     All Ottos Baroque = https://cms.stream.publicradio.org/cms.mp3
     1.FM - Always Christmas = http://sc-christmas.1.fm:8650/
+
+## Custom objects
+
+This scripts will work in any objects you want to put them in but the server script will assume that face 1 is a light.
+If you make a custom mesh, make sure to reserve one material for the light and make this material to map to face #1. In Blender you can do this by making the material the second in the list of materials linked to the object.
