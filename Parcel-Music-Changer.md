@@ -62,7 +62,12 @@ The sever is shipped with the following list in the configuration file:
     All Ottos Baroque = https://cms.stream.publicradio.org/cms.mp3
     1.FM - Always Christmas = http://sc-christmas.1.fm:8650/
 
-## Custom objects
+## Custom look
 
-These scripts will work in any objects you want to put them in but the server script will assume that face 1 is a light.
-If you make a custom mesh, make sure to reserve one material face for the light and make this material face to map face #1 in the object.
+The package includes the UV layouts for the box and the tuner button plus all the textures used in the included objects. All these textures are shipped full perms so you can use them as reference to create your own.
+
+### Custom objects
+
+You can also create your own objects and drop the scripts and the configuration files in them but there's a caveat concerning the server: 
+
+The server script will assume that face 0 is a light. If you make a custom mesh you have to make sure that the material face that will end up being face 0 is designed to function as a light.
