@@ -2,6 +2,11 @@ Parcel Music Changer is a system that allows a parcel owner to let anyone set th
 
 The system is composed of two parts: a **server** which is under the parcel owner's exclusive control and one or more **tuners**. The tuners are objects that allow users to select a stream station from a list of authorized stations that the parcel owner configured in the server.
 
+## Set up
+
+The system requires a rezzed server (the box) and at least one rezzed tuner (the button) to work. 
+Once you have the minimum components rezzed, activate the server first. Once the light turns blue, proceed to activate the tuner button. Following this order of events will guarantee the smoothest experience.
+
 ## Configuration
 
 Both components require configuration. The server is where the bulk of it is necessary. The tuner only needs to know the channel to use to communicate with the server.
@@ -61,6 +66,10 @@ The sever is shipped with the following list in the configuration file:
     FM Country = http://sc3c-sjc.1.fm:7806/
     All Ottos Baroque = https://cms.stream.publicradio.org/cms.mp3
     1.FM - Always Christmas = http://sc-christmas.1.fm:8650/
+
+## About permissions
+
+In the configuration section we learned that we have four grant modes available: `owner`, `group`, `list` and `public`. One thing that's important to keep in mind is that **permissions are checked in the server alone**. This means that the button always will respond and show the menu. When a specific request reaches the server, if the user operating the tuner is allowed the request will be fulfilled. If access is denied for the user the request fails silently; Meaning: the station doesn't change.
 
 ## Custom look
 
