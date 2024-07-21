@@ -71,12 +71,20 @@ To use a projector we need to specify the UUID of a texture or the name of a tex
 The rest of the attributes are related one to one with LSL Light properties. I won't get into details here but I will enumerate them and provide you a like to the official Wiki with everything you need to know about them: 
 
 **LightIntensity** Float
+
 **LightRadius** Float
+
 **LightFalloff** Float
+
 **LightFov** Float
+
 **LightFocus** Float
+
 **LightAmbience** Float
+
 **GlowIntensity** Float
+
 **ColorAlpha** Float
+
 
 [LSL Light - Second Life Wiki](https://wiki.secondlife.com/wiki/Category:LSL_Light)
