@@ -8,4 +8,5 @@ These three objects are provided for demonstration purposes but they look decent
 ## Setup
 The minimum setup we can build is composed by one switch and one lamp. One switch can control any number of lamps. At the same time, one lamp can be controlled by more than one switch.
 
--- UNDER CONSTRUCTION --
+### Controlling one lamp with multiple switches
+When we set up one lamp to be controlled by more than one switch we have to specifically mark the lamp as having multiple switches: we are going to see this in detail in the **Configuration** section below, look for `HasMultipleSwitches`. 
