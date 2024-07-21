@@ -88,3 +88,26 @@ The rest of the attributes are related one to one with LSL Light properties. I w
 
 
 [LSL Light - Second Life Wiki](https://wiki.secondlife.com/wiki/Category:LSL_Light)
+
+## Included resources
+
+The package includes multiple objects to help you get started with Lighting System.
+
+### Light bulb
+
+A simple mesh that looks like a light bulb. This object includes the lamp script and will work out-of-the box with the provided switch.
+
+### Directional light
+
+A low poly foldable lamp. This object has two linked parts which allow you to fold and rotate the lamp to aim the light to any direction.
+This lamp includes the lamp script in projector mode. The projector texture used in this lamp is also included in the package: look for `light_projector-circle_light-white_20blur - cmt`.
+
+### Single button two-states switch
+The provided switch object is a wall mounted switch with a two state button. The button can be in one of two possible states: on and off. The object is animated by using one face for the on position button and another face for the off position button. These faces are referenced in the **Switch configuration** section as `FaceOn` and `FaceOff`. 
+
+This switch has a all-in-one version of the script including: light control + sound control + switch state control.
+You can use this script in any object you own provided that the object has two alternate faces dedicated to the on and off positions.
+
+If your custom switch does not work this way, don't worry: you are covered... please keep on reading.
+
+### Prim cube with 
