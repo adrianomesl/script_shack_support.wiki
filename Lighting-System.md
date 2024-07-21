@@ -10,3 +10,37 @@ The minimum setup we can build is composed by one switch and one lamp. One switc
 
 ### Controlling one lamp with multiple switches
 When we set up one lamp to be controlled by more than one switch we have to specifically mark the lamp as having multiple switches: we are going to see this in detail in the **Configuration** section below, look for `HasMultipleSwitches`. 
+
+## Switch configuration
+### [General]
+
+**ChannelSeed** key - Default: 00000000-0000-0000-0000-000000000000
+
+The seed is used to calculate the communication channel therefore, the switch and the lamps it controls must have the same seed.
+
+**FaceOff** integer - Default: 1
+
+The number of the face to show when the switch goes to off position.
+
+**FaceOn** integer - Default: 2
+
+The number of the face to show when the switch goes to on position.
+
+### [Sound]
+
+**On** string/key - Default: click_sound
+
+The sound to play when the switch goes to on position.
+
+**Off** string/key - Default: click_sound
+
+The sound to play when the switch goes to off position.
+
+### [Lamps]
+
+Here we list the lamps that are to be controlled with this switch by name.
+**Enter one name per line**. 
+
+## Lamp configuration
+### [LightOn]
+### [LightOff]
