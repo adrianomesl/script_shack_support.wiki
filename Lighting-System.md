@@ -110,4 +110,43 @@ You can use this script in any object you own provided that the object has two a
 
 If your custom switch does not work this way, don't worry: you are covered... please keep on reading.
 
-### Prim cube with 
+### Lighting System Test Set
+The purpose of this object will be clear to you as soon as you rezz it. Here are some things to look at here: 
+
+  * Each switch controls two lamps.
+  * The projector lights and the color of the light face are the same. **Note that you must have advanced lighting mode enabled for this to work**.
+  * The light bulbs can also be colored.
+  * Study the configuration files, change settings and see what happens. Don't be afraid to break it, you have a clean copy in your inventory.
+
+The best way to create new light settings is to edit the light face and use the in-world feature light editor to find the values you want. Then, copy them to the configuration file under `LightOn`. 
+
+### Custom Switch Demo
+The custom switch demo included in the package is a prim cube. If you edit the cube and look its inventory you'll see the following files inside: 
+
+  * Sound file: `click_sound`
+  * Script: `switch-light`
+  * Script: `switch-object cmt`
+  * Script: `switch-sound cmt`
+  * Notecard: `switch.ini`
+
+This demo doesn't do anything impressive, it actually looks like it's not working well because it just hides and shows a face of the cube; However this simple demo is the starting point for you to create any kind of switches with any behaviour you want to give them.
+
+#### Script: switch-light
+This version of the script is dedicated exclusively to controlling the light. All the other functionality present in the all-in-one version we discussed earlier is not available in this script.
+
+This script must be present as-is in any custom switches you create along with the `switch.ini` configuration file. 
+
+#### Script: switch-object cmt
+The purpose of this script is to give you a skeleton for you to implement the behaviour of any custom switch you create.
+As we discussed above under **Single button two-states switch**, the all-in-one script will work if the object has dedicated faces to show alternatively depending on the switch's state. If you create a switch that doesn't have any kind of animations or the animation consists in moving parts instead of hiding/showing faces then you have to write your behaviour yourself and put it your copy of `switch-object cmt`. 
+
+#### Script: switch-sound cmt
+The purpose of this script is to give you a skeleton for you to implement the sound effects of any custom switch you create.
+If all you need is to play a sound when the button is touched, just edit the script and enter the name or UUID of the sounds in the following lines: 
+
+    string SOUND_ON = "click_sound";
+    string SOUND_OFF = "click_sound";
+
+As you see this script is ready to work for a simple scenario like this; but if you want a more elaborate sound effect, you can write your own code for `whenSwitchOn()` and `whenSwitchOff()` functions.
+
+If you want a more elaborate effect, just 
