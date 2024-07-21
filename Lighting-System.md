@@ -16,7 +16,7 @@ When we set up one lamp to be controlled by more than one switch we have to spec
 
 **ChannelSeed** key - Default: 00000000-0000-0000-0000-000000000000
 
-The seed is used to calculate the communication channel therefore, the switch and the lamps it controls must have the same seed.
+The seed is used to calculate the communication channel, therefore the switch and the lamps it controls must have the same seed.
 
 **FaceOff** integer - Default: 1
 
@@ -42,5 +42,41 @@ Here we list the lamps that are to be controlled with this switch by name.
 **Enter one name per line**. 
 
 ## Lamp configuration
-### [LightOn]
-### [LightOff]
+### [General]
+[General]
+
+**ChannelSeed** key - Default: 00000000-0000-0000-0000-000000000000
+
+The seed is used to calculate the communication channel, therefore the lamp and the switch that controls it must have the same seed.
+
+**Faces** Comma separated list - DefaultL: 1
+
+This is a list of all the faces of an object that need to be turned into lights.
+In the great majority of cases we only want to have one face as light source because whether we use projectors or not, the we can't really control where light is coming out from.
+The only reason why we may want to set more than one face here is to take advantage of the fact that these faces will change color and glow... thus for aesthetic purposes only.
+
+### [LightOn] and [LightOff]
+
+The other two configuration sections correspond to the settings of the light and faces when the lamp is on and when the lamp is off. Both states have the exact same attributes so we will describe them once. 
+
+**LampColorHex** Hex - Default: ffffff
+
+The color of the light and also of the face(s) listed above.
+
+**ProjectorTexture** string/key - Default: none
+
+By default `ProjectorTexture` is empty which means that the light will not use a projector; Instead it will be a normal light bulb.
+To use a projector we need to specify the UUID of a texture or the name of a texture that is inside the object's inventory along with the script.
+
+The rest of the attributes are related one to one with LSL Light properties. I won't get into details here but I will enumerate them and provide you a like to the official Wiki with everything you need to know about them: 
+
+**LightIntensity** Float
+**LightRadius** Float
+**LightFalloff** Float
+**LightFov** Float
+**LightFocus** Float
+**LightAmbience** Float
+**GlowIntensity** Float
+**ColorAlpha** Float
+
+[LSL Light - Second Life Wiki](https://wiki.secondlife.com/wiki/Category:LSL_Light)
