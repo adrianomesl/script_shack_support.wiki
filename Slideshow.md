@@ -2,7 +2,7 @@
 
 # Configure Slideshow
 
-The script requires the presence of a configuration file called `config.ini`. This configuration file has two sections: [General] and [Photos]. Since version 3.0.0 released on September the 17th, 2024 the [Photos] section is optional.
+The script requires the presence of a configuration file called `config.ini`. This configuration file has two sections: [General] and [Photos].
 
 ## General
 
