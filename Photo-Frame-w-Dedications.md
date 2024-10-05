@@ -60,7 +60,7 @@ The photos are displayed in the order they are listed.
 # Stamping a dedication
 
 Dedications is a new feature aimed to allow people to have a cool nice gesture towards us... and us towards them. 
-The reason I explained this in such a seemingly weird way is that whether we buy the frame ourselves or someone sends it to us as a gift; we are able to receive dedications from anyone and stamp them rezzed frames.
+The reason I explained this in such a seemingly weird way is that whether we buy the frame ourselves or someone sends it to us as a gift; we are able to receive dedications from anyone and stamp them on rezzed frames.
 Since all the frames are copy/modify we can stamp every single dedication we receive on different frames... but each dedication can only be stamped in **ONE** frame.
 
 Dedications are delivered using the **Photo Frame Dedication Applier BOT** which is available for free in the Marketplace store. I'm not going to explain here how to use the BOT, this page is about the frame so let's talk about that.
