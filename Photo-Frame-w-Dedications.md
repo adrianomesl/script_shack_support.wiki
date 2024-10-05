@@ -18,9 +18,11 @@ The script requires the presence of a configuration file called `config.ini`. Th
 
 **`Mode` `slideshow | single` - Default `slideshow`**. If `Mode` is set to `single` then regardless of how many photos are inside the object's content or how many UUIDs are listed under the `[Photos]` section; only the first one will be displayed. 
 
-**`AutoDetectPhotos` `no | yes` - Default `no`**. **Since version 3.0.0** the whole `[Photos]` section became optional. By setting `AutoDetectPhotos` to `yes` the script will search for photos inside the object's inventory. 
+**`AutoDetectPhotos` `no | yes` - Default `no`**. The whole `[Photos]` section is optional. By setting `AutoDetectPhotos` to `yes` the script will search for photos inside the object's inventory. 
 
 **`Orientation` `landscape | portrait` - Default `landscape`**. When `portrait` is set, the displayed image will be rotated 90 degrees.
+
+**`DedicationIsPublic` `no | yes` - Default `no`**. We'll talk about dedications later in this document but for now it suffice to say that setting this property to `yes` will allow anyone touching the frame to see the dedication message, sender and date.
 
 ## Slideshow Settings
 
@@ -58,7 +60,14 @@ The photos are displayed in the order they are listed.
 # Stamping a dedication
 
 Dedications is a new feature aimed to allow people to have a cool nice gesture towards us... and us towards them. 
-The reason I explained this in such a seemingly weird way is that whether we buy the frame ourselves or someone sends it to us as a gift; we are able to receive a dedication from anyone and stamp it on a rezzed frame.
+The reason I explained this in such a seemingly weird way is that whether we buy the frame ourselves or someone sends it to us as a gift; we are able to receive dedications from anyone and stamp them rezzed frames.
 Since all the frames are copy/modify we can stamp every single dedication we receive on different frames... but each dedication can only be stamped in **ONE** frame.
+
+Dedications are delivered using the **Photo Frame Dedication Applier BOT** which is available for free in the Marketplace store. I'm not going to explain here how to use the BOT, this page is about the frame so let's talk about that.
+
+When a frame is rezzed and running, that is: it's showing a slide show or a single photo; the owner can touch it. If the frame is virgin (a dedication has not been stamped) touching it will put it in listening mode. If an applier BOT is around, the connection will be established and the dedication will end up in the frame.
+
+If the frame already has a dedication stamped, touching the frame will say in nearby chat: message, sender and date. 
+Depending on the value given to `DedicationIsPublic` under `[General]`; this action can be performed by anyone or only the owner. 
 
 
