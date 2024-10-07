@@ -1,11 +1,14 @@
 **Photo Frame w/Dedications** (PFwD) is a complete remake of the deprecated **Photo Frame**. PFwD is the same Photo Frame general concept but it comes completely re-designed and with a few super cool new features.
 
 One recurring comment about this product is that it's complex. This is partially true. PFwD is a highly versatile script designed to turn any object into a photo frame so it's not limited to the provided frames.
-This versatility comes with a certain complexity when it comes to setting it up. As you'll see as you keep reading, there are many settings at our disposal. **The good news is that most of these settings don't need to be touched at all, unless you want to run the script in a custom frame**.
+This versatility comes with a certain complexity when it comes to setting it up. As you'll see as you keep reading, there are many settings at our disposal. But the fact is that PFwD is not complex at all and I will prove this to you by providing a **Quick setup guide** that will let you get going in no time.
+
+The script requires the presence of a configuration file called `config.ini`. This configuration is divided into sections: [General], [SlideshowSettings] and [Photos]. A working configuration file is included in the package and in most cases the only part you will want to change is the [Photos] section... which is where you list the photos... but there's even another way to do things that lets you ignore the section altogether. 
+
 
 # Quick setup guide
 
-I added this section to make your life much easier if you are going to use the script with any of the provided frames. So here's the quick setup guide:
+I added this section to make your life much easier if you are going to use the script with any of the provided frames. In the vast majority of situations, all you'll need is to follow this quick setup guide:
 
 ### You don't want to bother with UUIDs and time consuming settings?
 
@@ -20,8 +23,6 @@ I added this section to make your life much easier if you are going to use the s
 If there are more than one photos, regardless of the value of `AutoDetectPhotos`, **only the first one in the list will be displayed**.
 
 # Configure Photo Frame
-
-The script requires the presence of a configuration file called `config.ini`. This configuration is divided into the sections: [General], [SlideshowSettings] and [Photos].
 
 ## General
 
