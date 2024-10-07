@@ -1,6 +1,23 @@
-** THIS DOCUMENT IS WORK IN PROGRESS AS OF 5 October 20204 ** The product mentioned in this page has not yet been released. 
+**Photo Frame w/Dedications** (PFwD) is a complete remake of the deprecated **Photo Frame**. PFwD is the same Photo Frame general concept but it comes completely re-designed and with a few super cool new features.
 
-**Photo Frame w/Dedications** (PFwD) is a complete remake of my retired product **Photo Frame**. PFwD is the same Photo Frame general concept but it comes completely re-designed and with a few super cool new features.
+One recurring comment about this product is that it's complex. This is partially true. PFwD is a highly versatile script designed to turn any object into a photo frame so it's not limited to the provided frames.
+This versatility comes with a certain complexity when it comes to setting it up. As you'll see as you keep reading, there are many settings at our disposal. **The good news is that most of these settings don't need to be touched at all, unless you want to run the script in a custom frame**.
+
+# Quick setup guide
+
+I added this section to make your life much easier if you are going to use the script with any of the provided frames. So here's the quick setup guide:
+
+### You don't want to bother with UUIDs and time consuming settings?
+
+  1. **Set `AutoDetectPhotos` to `yes`**.
+
+  2. Drop the photos in the frame content. The slideshow will go in alphabetical order.
+
+### Do you want to show only one photo instead of a slide show?
+
+**Set `Mode` to `single`**.
+
+If there are more than one photos, regardless of the value of `AutoDetectPhotos`, **only the first one in the list will be displayed**.
 
 # Configure Photo Frame
 
