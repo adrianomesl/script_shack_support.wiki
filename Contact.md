@@ -1,11 +1,19 @@
 Contact Information for Script Shack {sng}'s customers
 
-## Contact person: AdrianOme Resident
+## Contact persons: 
 
-  * Contact directly in-world if online.
+  * TinkerByte Resident
+
+  * AdrianOme Resident
+
+## Contact channels
+
   * Send a notecard through inventory offer.
-  * Drop a notecard inside the mail box located at the main store building (see SLURL below).
 
-## In-world locations
+  * Drop a notecard in the mail box robot at the main building (see SLURL below).
 
-  * Script Shack {sng} - http://maps.secondlife.com/secondlife/Vacit/60/173/72
+  * Directly in-world if online. This is the least preferred channel because I'm often working or visiting friends; but if you reach out I will respond.
+
+## In-world location
+
+  * Script Shack {sng} Showroom - http://maps.secondlife.com/secondlife/Vacit/60/173/72
