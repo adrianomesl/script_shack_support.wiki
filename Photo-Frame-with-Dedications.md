@@ -88,9 +88,9 @@ When a frame is rezzed and running, that is: it's showing a slide show or a sing
 If the frame already has a dedication stamped, touching the frame will say in nearby chat: message, sender and date. 
 Depending on the value given to `DedicationIsPublic` under `[General]`; this action can be performed by anyone or only the owner. 
 
-# Responses to reviews
+# Responses to feedback
 
-I thought that it would help to create a sort of fake-ish F.A.Q inspired in different feedback I've received.
+Here's some additional information based on actual feedback I've received from users.
 
 **This takes a fair amount of work to set up. You must past each photo's UUID into a notecard, and then append some numbers after them**
 
