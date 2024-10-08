@@ -88,4 +88,33 @@ When a frame is rezzed and running, that is: it's showing a slide show or a sing
 If the frame already has a dedication stamped, touching the frame will say in nearby chat: message, sender and date. 
 Depending on the value given to `DedicationIsPublic` under `[General]`; this action can be performed by anyone or only the owner. 
 
+# Responses to reviews
+
+I thought that it would help to create a sort of fake-ish F.A.Q inspired in different feedback I've received.
+
+**This takes a fair amount of work to set up. You must past each photo's UUID into a notecard, and then append some numbers after them**
+
+As explained above using the UUIDs is optional. You can use the image names as long as you put the images inside the object's content.
+
+The number mentioned here is the per-photo scale; which is optional. Now version 2 had a bug that threw an error if the scale was not specified. The fix to this bug along with the `AutoDetectPhotos` setting was released in version 3.0.0 on September the 17th 2024.
+
+**This frame is too complex**
+
+Since all you need to do to make this work is tune up a couple of settings as explained in the **Quick setup guide** above; I understand that by "complex" they mean that there's a lot to read. It's true, the configuration file may look intimidating because it has a lot of text in it, but most of it is help text; if you remove every commented line in the file, it comes down to eleven settings.
+
+**I don't like that the frame looks touchable when I hover my mouse**
+
+This complaint kind of made a lot of sense so I disabled the touch action. So following this update, every time you need to touch the frame you have to do this: 
+
+  1. Right click on the frame to pull the contextual menu.
+
+  2. Click on the `Touch` option.
+
+There are three situations in which you need to touch the frame: 
+
+  1. To wake the script up every time the script resets. 
+
+  2. To sync with a **Photo Frame Dedication Applier BOT**.
+
+  3. To make the frame speak in chat the dedication message, sender name and date.
 
