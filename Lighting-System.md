@@ -26,7 +26,8 @@ The number of the face to show when the switch goes to off position.
 
 The number of the face to show when the switch goes to on position.
 
-**Reach** (10m|20m|100m|region) - Default: 10m (Since version `1.1.0`)
+**Reach** (10m|20m|100m|region) - Default: 10m
+*(Since version `1.1.0`)*
 
 The reach of a switch determines how far a lamp can be to react to it. 
 In general, for script global efficiency shortest distances are better but, as always, there are specific cases that requires flexibility.
