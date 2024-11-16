@@ -26,14 +26,6 @@ The number of the face to show when the switch goes to off position.
 
 The number of the face to show when the switch goes to on position.
 
-**HasMultipleSwitches** (no|yes) - Default: no
-
-Any lamp can be controlled by multiple switches but there are two different possible behaviours for the lamp when more than one switch is controlling it: 
-
-  * **Default behaviour**. The default behaviour is in place if `HasMultipleSwitches` is missing or set to `no`. In this case, a lamp that is **on** can only be turned off when a switch send the `turn-off` command. In the same way, a lamp can only be turned on when it receives a `turn-on` command from any switch.
-
-  * **Has multiple switches**. When `HasMultipleSwitches` is set to `yes` the lamp will behave more like a real life lamp controlled by multiple switches; That is: any switch will toggle the current state of the lamp regardless of the switch state and the lamp state. 
-
 ### [Sound]
 
 **On** string/key - Default: click_sound
@@ -62,6 +54,14 @@ The seed is used to calculate the communication channel, therefore the lamp and 
 This is a list of all the faces of an object that need to be turned into lights.
 In the great majority of cases we only want to have one face as light source because whether we use projectors or not, the we can't really control where light is coming out from.
 The only reason why we may want to set more than one face here is to take advantage of the fact that these faces will change color and glow... thus for aesthetic purposes only.
+
+**HasMultipleSwitches** (no|yes) - Default: no
+
+Any lamp can be controlled by multiple switches but there are two different possible behaviours for the lamp when more than one switch is controlling it: 
+
+  * **Default behaviour**. The default behaviour is in place if `HasMultipleSwitches` is missing or set to `no`. In this case, a lamp that is **on** can only be turned off when a switch send the `turn-off` command. In the same way, a lamp can only be turned on when it receives a `turn-on` command from any switch.
+
+  * **Has multiple switches**. When `HasMultipleSwitches` is set to `yes` the lamp will behave more like a real life lamp controlled by multiple switches; That is: any switch will toggle the current state of the lamp regardless of the switch state and the lamp state. 
 
 ### [LightOn] and [LightOff]
 
