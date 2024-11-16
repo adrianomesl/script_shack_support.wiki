@@ -66,9 +66,9 @@ The only reason why we may want to set more than one face here is to take advant
 
 Any lamp can be controlled by multiple switches but there are two different possible behaviours for the lamp when more than one switch is controlling it: 
 
-  * **Default behaviour**. The default behaviour is in place if `HasMultipleSwitches` is missing or set to `no`. In this case, a lamp that is **on** can only be turned off when a switch send the `turn-off` command. In the same way, a lamp can only be turned on when it receives a `turn-on` command from any switch.
+  * **Default behaviour**. The default behaviour is in place if `HasMultipleSwitches` is missing or set to `no`. In this case, a lamp that is ON can only be turned OFF when a switch send the `turn-off` command. In the same way, a lamp can only be turned ON when it receives a `turn-on` command from any switch.
 
-  * **Has multiple switches**. When `HasMultipleSwitches` is set to `yes` the lamp will behave more like a real life lamp controlled by multiple switches; That is: any switch will toggle the current state of the lamp regardless of the switch state and the lamp state. 
+  * **Has multiple switches**. When `HasMultipleSwitches` is set to `yes` the lamp will behave more like a real life lamp controlled by multiple switches, that is: any switch will toggle the current state of the lamp regardless of the switch state and the lamp state. 
 
 ### [LightOn] and [LightOff]
 
