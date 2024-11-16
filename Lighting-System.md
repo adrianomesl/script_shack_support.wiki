@@ -59,8 +59,8 @@ The seed is used to calculate the communication channel, therefore the lamp and 
 **Faces** Comma separated list - DefaultL: 1
 
 This is a list of all the faces of an object that need to be turned into lights.
-In the great majority of cases we only want to have one face as light source because whether we use projectors or not, the we can't really control where light is coming out from.
-The only reason why we may want to set more than one face here is to take advantage of the fact that these faces will change color and glow... thus for aesthetic purposes only.
+In the great majority of cases we only want to have one face as light source because whether we use projectors or not, we can't really control where light is coming out from.
+The only reason why we may want to set more than one face here is to take advantage of the fact that these faces will change color and glow... thus giving the illusion of light coming from them for aesthetic purposes only.
 
 **HasMultipleSwitches** (no|yes) - Default: no
 
