@@ -164,4 +164,3 @@ If all you need is to play a sound when the button is touched, just edit the scr
 
 As you see this script is ready to work for a simple scenario like this; but if you want a more elaborate sound effect, you can write your own code for `whenSwitchOn()` and `whenSwitchOff()` functions.
 
-If you want a more elaborate effect, just 
