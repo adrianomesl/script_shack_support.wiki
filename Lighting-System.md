@@ -26,6 +26,14 @@ The number of the face to show when the switch goes to off position.
 
 The number of the face to show when the switch goes to on position.
 
+**HasMultipleSwitches** (no|yes) - Default: no
+
+Any lamp can be controlled by multiple switches but there are two different possible behaviours for the lamp when more than one switch is controlling it: 
+
+  * **Default behaviour**. The default behaviour is in place if `HasMultipleSwitches` is missing or set to `no`. In this case, a lamp that is **on** can only be turned off when a switch send the `turn-off` command. In the same way, a lamp can only be turned on when it receives a `turn-on` command from any switch.
+
+  * **Has multiple switches**. When `HasMultipleSwitches` is set to `yes` the lamp will behave more like a real life lamp controlled by multiple switches; That is: any switch will toggle the current state of the lamp regardless of the switch state and the lamp state. 
+
 ### [Sound]
 
 **On** string/key - Default: click_sound
@@ -68,7 +76,7 @@ The color of the light and also of the face(s) listed above.
 By default `ProjectorTexture` is empty which means that the light will not use a projector; Instead it will be a normal light bulb.
 To use a projector we need to specify the UUID of a texture or the name of a texture that is inside the object's inventory along with the script.
 
-The rest of the attributes are related one to one with LSL Light properties. I won't get into details here but I will enumerate them and provide you a like to the official Wiki with everything you need to know about them: 
+The rest of the attributes are related one to one with LSL Light properties. I won't get into details here but I will enumerate them and provide you a link to the official Wiki with everything you need to know about them: 
 
 **LightIntensity** Float
 
