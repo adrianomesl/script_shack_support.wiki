@@ -1,8 +1,17 @@
 **The Gift Unpacker** is a set of two unpacking scripts designed for two very specific use cases as described in this document under **Rez and Unpack** and **Hold and Unpack**.
 
+# Preparations
+
+**Since version 1.0.1, all the included boxes are shipped without scripts. Before any of these boxes can be used you need to drop the scripts inside them**.
+
+The scripts are shipped inside boxes named with the `Scripts inside` prefix.
+
+  * **Scripts inside - Rez Gift Box (rez to open)**. Contains the rezzable gift box script. Use this scrip in any of the **Adrian** box model.
+  * **Scripts inside - Mini Box (rez to open)**. Contains the mini box script. Use this scrip in any box that is meant to give away. This script requires the presence of the `ss-hold-minibox` animation. This animation is triggered on the box holder and makes them look as if they are looking inside the box.
+
 # Rez and Unpack
 
-_You want to give gifts to one or more people, so you organize a gathering at your place and lay out gift boxes for visitors to find them. Each box has a name tag indicating who is the intended recipient. People will come to your place be surprised with a gift waiting for them_.
+*You want to give gifts to one or more people, so you organize a gathering at your place and lay out gift boxes for visitors to find them. Each box has a name tag indicating who is the intended recipient. People will come to your place be surprised with a gift waiting for them*.
 
 The thing to note about this scenario is that the script is NO-TRANSFERABLE, so you **can NOT** give the boxes away with this script. **You have to rez the box at your place and let recipients come to grab the gifts**.
 
