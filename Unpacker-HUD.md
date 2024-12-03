@@ -14,15 +14,6 @@ The HUD can be setup by means of a one-time-use configuration notecard that defi
 Setting up a HUD is a one-time thing but you can do it as many times as you need by dropping a notecard called `config.ini` in the content.
 
 # Package content
-# Unpacker HUD
-
-Unpacker HUD is our own custom unpacking tool shipped with most of Script Shack and Bot Life products.
-
-This HUD is designed to support complex products with hundreds of files distributed across multiple folders, as well as simple packages with just a few files.
-
-Please refer to the Wiki page for the most complete and up-to-date information about this product's capabilities and instructions for use.
-
-## Package content
 
 The package contains for boxes inside. Each of the boxes must be rezzed to extract their content.
 
@@ -50,4 +41,94 @@ You are not allowed to resell any of the scripts included in the package. If you
 
 You are required to **disable the transfer permission** before you distribute the unpacker with your products inside.
 
-# Configuration 
+# Configuration
+
+As mentioned above, only the `main` script needs to be configured. The script will detect when you drop a file called `config.ini` inside the content of the object that contains the main script and initiate the configuration process.
+
+After all the settings have been processed, the `config.ini` file will be destroyed since it's no longer needed. If you need to change any settings, you have to drop a new configuration file to trigger the setup again.
+
+## [General]
+
+The settings `SoundId` and `SoundVolume` refer to the sound click sound that plays every time a button in the HUD is pressed.
+
+**SoundId** string - Default: *no sound*
+
+This is the UUID of any sound or the name of a sound that must exist inside the HUD's root content.
+
+**SoundVolume** float (0.0 to 1.0) - Default: 0
+
+This is self explanatory but keep in mind that everyone around the HUD user will hear this sound.
+
+**AutoDetach** integer - Default: 0 (do not detach)
+
+Any value grater than 0 will cause the HUD to auto-detach form the wearer after the inventory has been delivered. A value of 0 means that the HUD will **not** detach automatically. 
+**This setting will be ignored in multiple-folder HUDs**. 
+
+There are a few caveats that you need to be aware of if you want to use this feature:
+
+  * There is no way to know if an inventory transfer failed or not. So every transfer request is assumed to have succeeded. 
+
+  * There is not way to know if the recipient accepted the transfer or not. So the HUD will be detached even if the recipient declined the transfer.
+
+I personally prefer to disable this and always include a **[close]** button in the HUD.
+
+## [Info:*]
+
+Information sections allow you to define text content to be displayed in a system dialog when a button in the HUD is pressed. You can add as many information buttons to your HUD as you need. Some use cases for these are:
+
+  * Show your Marketplace store URL.
+  * Social media links.
+  * Brief contextual help.
+
+The general format for this feature is the following:
+
+    [Info:SomeName]
+
+    This is the content that will be displayed in the dialog when the button
+    with name "Info:SomeName" is pressed.
+
+    You can include URLs here that will become clickable.
+
+The script will look for a button having the name **Info:SomeName**. When this button is pressed, a dialog box opens with whatever text follows.
+
+### Using the placeholder
+
+This feature also allows you to put a placeholder in the text to be replaced with information at run time. Here's an example: 
+
+    [Info:Marketplace]
+
+    Visit our Markeplace store:
+
+    {?}
+
+As you see above, this info section is meant to show a link to the Marketplace store. The **{?}** symbol is the placeholder which will be replaced at run time with whatever the button has inside the **description field**.
+
+**You can use only one placeholder**.
+
+The purpose of this is to make it easier for you to change information that may change without the need to re-configure the script.
+
+# Button types
+
+The main script can identify a series of button types that determines their behaviour. The type of a button is given through the object's name field.
+
+Here's a list of available types: 
+
+## close
+
+Any button having the word `close` in the name field will detach the HUD when pressed.
+
+## package
+
+A button named package is meant to contain deliverables in a single folder HUD.
+
+## folder
+
+This button type is similar to `package` but it is meant to contain deliverables in a multiple folders HUD.
+
+## info:*
+
+We already discussed the information buttons: The name of information buttons must be exactly the same declared in the configuration notecard 
+**without** the enclosing **[** and **]**
+
+# Prepare a HUD for distribution
+
