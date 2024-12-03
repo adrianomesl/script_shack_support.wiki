@@ -158,7 +158,7 @@ A single folder HUD is a HUD that has only one unpacker button containing all th
 
 If you choose to have a caption then the one unpacker button's name must be **package**. If you don't intend to put a caption then the unpacker button can be called **folder**.
 
-![Single folder unpacker button](https://github.com/adrianomesl/script_shack_support/blob/main/products/unpacker%20hud/single%20package%20guide.png)
+![Single folder unpacker button](https://github.com/adrianomesl/script_shack_support/blob/main/products/unpacker%20hud/single%20package%20guide%2002.png)
 
 ## Multiple folders HUD
 
