@@ -149,3 +149,27 @@ We'll learn more about this under **Prepare a HUD for distribution**.
 
 # Prepare a HUD for distribution
 
+An unpacker HUD is composed of a linkset with a main prim (the linkset root), and as many child prims as button's you need. 
+In the case of a single folder HUD the linkset can also have an additional child for the caption.
+
+## Single folder HUD
+
+A single folder HUD is a HUD that has only one unpacker button containing all the deliverables. This kind of HUD **may** (not required) include a caption to show the product's name.
+
+If you choose to have a caption then the one unpacker button's name must be **package**. If you don't intend to put a caption then the unpacker button can be called **folder**.
+
+![Single folder unpacker button](https://github.com/adrianomesl/script_shack_support/blob/main/products/unpacker%20hud/single%20package%20guide.png)
+
+## Multiple folders HUD
+
+A multiple folders HUD is a HUD that has multiple unpacking buttons, each of which has deliverables inside. 
+
+Although technically you can use the caption in a multiple folders HUD, doing so could confuse your customers because there can only be one caption. I recommend to put descriptive names on the buttons themselves, as shown in the included sample HUD (the included multiple folders HUD is the one used by Bot Life to ship the NEXA robot avatar).
+
+Each of the buttons containing deliverables must have the name **folder**. The description field must be the intended folder name that will be created in the recipient's inventory.
+
+# What's next?
+
+I rely on customers' feedback to improve this documentation. Please, if the information here is not helpful to you, **let me know!** so I can make it better.
+
+Script Shack {sng}'s customers are entitled to join the support group; Make sure you ask TinkerByte to send you an invitation.
