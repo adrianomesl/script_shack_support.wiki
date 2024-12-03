@@ -130,5 +130,12 @@ This button type is similar to `package` but it is meant to contain deliverables
 We already discussed the information buttons: The name of information buttons must be exactly the same declared in the configuration notecard 
 **without** the enclosing **[** and **]**
 
+# Caption
+
+A single folder HUD can show the name of the product on a caption. The caption requires an object in the HUD.
+Study the **SS{sng} - Sample HUD Single folder (rez to open)** to know more; The caption holder in this HUD is the yellow prim.
+
+The caption text will always be center-aligned with the caption holder prim's center point; Keep this in mind when you design your HUD.
+
 # Prepare a HUD for distribution
 
