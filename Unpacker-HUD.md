@@ -132,10 +132,20 @@ We already discussed the information buttons: The name of information buttons mu
 
 # Caption
 
-A single folder HUD can show the name of the product on a caption. The caption requires an object in the HUD.
+A single folder HUD can show the name of the product on a caption. The caption requires an object in the HUD to hold it having the name **caption**.
 Study the **SS{sng} - Sample HUD Single folder (rez to open)** to know more; The caption holder in this HUD is the yellow prim.
 
-The caption text will always be center-aligned with the caption holder prim's center point; Keep this in mind when you design your HUD.
+The caption text will always be center-aligned with the holder prim's center point; Keep this in mind when you design your HUD.
+
+## Caption's text
+
+The text shown as caption comes from the one **package** button. This is the reason why a single folder HUD carries a single button called **package**. **Whatever text is inside the package button's description will be shown by the caption**.
+
+# Folder names
+
+When a HUD user presses an unpacker button, the button's content is copied to their inventory under a folder. You can control the name of this folder by setting it in the unpacker buttons' description field.
+
+We'll learn more about this under **Prepare a HUD for distribution**.
 
 # Prepare a HUD for distribution
 
