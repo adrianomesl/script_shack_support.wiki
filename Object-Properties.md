@@ -87,3 +87,19 @@ Object Properties supports a non-standard form to create multi line text values.
 
 We begin by setting the value of the property to `BOT` which stands for **Begin Of Text**. Every text between this line and the line having the code `EOT` - which stands for **End Of Text**- is considered the value of the property. The codes `BOT` and `EOT` are **not included** in the value.
 
+## Ignored lines
+
+The configuration INI file is meant to be human friendly so there are elements that we can include in the file that are ignored during processing. 
+
+### Comments
+
+Lines having the first character being: `;` or `#` are considered comments.
+
+### Empty lines
+
+We can use empty lines to make the file easy to read. All empty lines are discarded **EXCEPT** those that appear between `BOT` and `EOT`. Empty lines between these text delimiters are considered part of the text thus kept as part of the value.
+
+### Section names
+
+We mentioned that section names are enclosed between a pair of: `[` and `]`. The reality is however that only the first one is considered. In other words: Any line having `[` as the first character will be ignored, regardless of the ending symbol. Nevertheless, make sure to write name sections with the closing `]`. Also instruct your customers to respect the notation when they edit the properties.
+
