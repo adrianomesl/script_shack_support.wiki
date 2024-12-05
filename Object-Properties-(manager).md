@@ -48,7 +48,7 @@ For example:
         llSay(0, "The property is null");
     }
 
-The constant `NOT_SET` is an empty string so we can only use this technique with string values. If the stored value is supposed to be of some other type such as a number, a vector, etc; you need to implement your own logic to determine if a property has a valid value, for example: 
+The constant `NOT_SET` is an empty string so we can only use this technique with string values. If the stored value is supposed to be of some other type such as a number, a vector, etc; you need to implement your own logic to determine if a property has a value considered valid, for example: 
 
     integer iSpeed = ssOpReadInteger("speed");
 
