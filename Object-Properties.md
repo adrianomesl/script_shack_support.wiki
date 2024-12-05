@@ -56,3 +56,34 @@ The constant `NOT_SET` is an empty string so we can only use this technique with
       llSay(0, "Invalid speed");
     }
 
+# Configuration file
+
+The OP loader scans the object's inventory for a file called `object-properties.ini`. **This is the only file that will trigger the loader**.
+
+The configuration file is expected to provide settings using a standard INI formatting that goes like this: 
+
+    PropertyName = value
+
+## Organizing the file
+
+For organization and documentation purposes we can divide the properties in sections. Section names are enclosed between `[` and `]` like this: 
+
+    [General]
+
+    [EngineProperties]
+
+The section names themselves are not stored anywhere in the object.
+
+## Special text properties
+
+Object Properties supports a non-standard form to create multi line text values. Here's how we define these properties for OP: 
+
+    PropertyName = BOT
+    The text here
+    in multiple lines
+
+    also empty lines are supported.
+    EOT
+
+We begin by setting the value of the property to `BOT` which stands for **Begin Of Text**. Every text between this line and the line having the code `EOT` - which stands for **End Of Text**- is considered the value of the property. The codes `BOT` and `EOT` are **not included** in the value.
+
