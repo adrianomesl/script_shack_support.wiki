@@ -7,7 +7,7 @@ It is possible that the information in this wiki is not 100% applicable to your 
 
   * **I messed up**. It's possible for me to forget to update the pages after releasing an update. Please, let me know so I can fix it.
 
-# Whats new
+# What's new
 
   * [Object Properties](https://marketplace.secondlife.com/p/Object-Properties/26657909). Transferring key-value pairs from a notecard to an object is a trivial task with this script.
 
