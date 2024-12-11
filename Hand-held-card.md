@@ -58,7 +58,9 @@ You will have to repeat these steps for the other face.
 
 If you choose this method, for example because you want your recipient to have the texture itself as well as the card then **make sure that the textures are full-perms, this means: copy/modify/transfer**, otherwise they will get an error when they try to view the card. 
 
+<a title="View full size image" target="_blank" href="https://raw.githubusercontent.com/adrianomesl/script_shack_support/refs/heads/main/images/ss%20wiki%20-%20object%20editor%20screenshots%20-%20content.png">
 <img src="https://raw.githubusercontent.com/adrianomesl/script_shack_support/refs/heads/main/images/ss%20wiki%20-%20object%20editor%20screenshots%20-%20content.png" width="600px" />
+</a>
 
   * Edit the card and activate the **Content** tab. 
   * Look for the textures in your inventory.
