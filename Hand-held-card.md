@@ -56,13 +56,20 @@ You will have to repeat these steps for the other face.
 
 ### Drop the textures in the object's content
 
+If you choose this method, for example because you want your recipient to have the texture itself as well as the card then **make sure that the textures are full-perms, this means: copy/modify/transfer**, otherwise they will get an error when they try to view the card. 
+
+<img src="https://raw.githubusercontent.com/adrianomesl/script_shack_support/refs/heads/main/images/ss%20wiki%20-%20object%20editor%20screenshots%20-%20content.png" width="600px" />
+
   * Edit the card and activate the **Content** tab. 
   * Look for the textures in your inventory.
   * Copy the textures from your inventory and put them inside the card's content.
   * Rename the textures as **front** and **back**.
 
-#### Zoom in the last step
+#### Rename the textures as **front** and **back**
 
-Whenever the card is viewed, either held or rezzed, if a texture exists with the exact name **front**, it will be stamped in the front face. If a texture with the exact name **back** is present inside the object, then this texture will be stamped in the back face of the card. 
+This last step is very important so lets talk about it a bit more. 
 
+Whenever the card is viewed, either held or rezzed, if a texture exists with the exact name **front**, this texture will be stamped in the front face. If a texture with the exact name **back** is present inside the object, then this texture will be stamped in the back face of the card.
+
+The combinations here are multiple, for example: you could set the back face directly on the object's face and include the front face inside the card's content. This would allow your recipient to extract the texture and use it in other ways. 
 
