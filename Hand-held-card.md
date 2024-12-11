@@ -36,15 +36,25 @@ Right click on the object from your inventory and open the **Properties**. From 
 
 There are two ways to do this, the best fit for you depends on how comfortable you are editing objects in world. 
 
-You can either rez the card somewhere or add it as attachment. The important thing is that you can access the object to edit it.
+Regardless of the method you choose I suggest that you start by rezzing the card. When you rez the card, the object will become larger; Don't worry about this, it is the expected behavior.
 
 ### Set the textures on the faces
 
-Experienced SL users will prefer this method because it's the most reliable. Just edit the faces and set the texture on them as usual.
+Experienced SL users will prefer this method because it's the most reliable.
+
+Open the object editor dialog and activate the **texture** tab (see image below).
+
+<img src="https://raw.githubusercontent.com/adrianomesl/script_shack_support/refs/heads/main/images/ss%20wiki%20-%20object%20editor%20screenshots%20-%20texture.png" width="600px" />
+
+The image shows screenshots from FireStorm and LindenLab viewers. Make sure to:
+
+  * Enable the "Select face" option.
+  * Touch the one face you want to put the texture on to make it the only selected face.
+  * Touch the texture square (Diffuse in FireStorm). This will open a dialog that lets you select the texture from your inventory.
+
+You will have to repeat these steps for the other face.
 
 ### Drop the textures in the object's content
-
-Less experienced users may prefer to go this way instead, it requires a few more steps but it's also easier to setup: 
 
   * Edit the card and activate the **Content** tab. 
   * Look for the textures in your inventory.
