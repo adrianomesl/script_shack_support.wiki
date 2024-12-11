@@ -42,7 +42,9 @@ Experienced SL users will prefer this method because it's the most reliable.
 
 Open the object editor dialog and activate the **texture** tab (see image below).
 
+<a title="View full size image" target="_blank" href="https://raw.githubusercontent.com/adrianomesl/script_shack_support/refs/heads/main/images/ss%20wiki%20-%20object%20editor%20screenshots%20-%20texture.png" rel="noreferrer noopener">
 <img src="https://raw.githubusercontent.com/adrianomesl/script_shack_support/refs/heads/main/images/ss%20wiki%20-%20object%20editor%20screenshots%20-%20texture.png" width="600px" />
+</a>
 
 The image shows screenshots from FireStorm and LindenLab viewers. Make sure to:
 
