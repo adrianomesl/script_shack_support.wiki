@@ -1,5 +1,3 @@
-** THIS DOCUMENT IS WORK IN PROGRESS, I will improve it as I find time. Meanwhile, please, contact TinkerByte in-world for direct support. ** 
-
 **Hand held card** (HHC) is a versatile **full permissions** celebration card system. Everywhere in the sales literature I claim that this is *the last card system you will ever buy*. Here's how I backup this claim: 
 
 ## Versatile
