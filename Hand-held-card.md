@@ -75,6 +75,19 @@ Whenever the card is viewed, either held or rezzed, if a texture exists with the
 
 The combinations here are multiple, for example: you could set the back face directly on the object's face and include the front face inside the card's content. This would allow your recipient to extract the texture and use it in other ways. 
 
+# Deliver a notecard
+
+This card can also deliver a notecard to the recipient. To activate this feature all you need to do is to put the notecard in the card's content.
+There is no constraint for the name of the notecard but **only one notecard will be delivered**.
+
+If a notecard is present, as soon as the recipient holds or rezzes the card, a message will notify them about it with the instructions to get it, like shown below: 
+
+    This card has a notecard for you.
+    Touch and hold for 2 seconds or more
+    to take it.
+
+This behavior will be available for as long as the notecard remains inside the card's content. 
+
 # What's next?
 
 I do my best to create documentation that's as brief as possible and yet complete and helpful. If this document wasn't helpful, please reach out and let me know. 
