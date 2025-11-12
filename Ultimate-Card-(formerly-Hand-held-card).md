@@ -124,8 +124,16 @@ If you use any of those things, then you should read this section.
 **`TuneID`: `<integer>` - Default `0`**. The ID of a tune from the catalog.
 
 To make the Card Storage Music Box play a specific tune when the card is rezzed, give `TuneID` the ID of the tune you want from the 
-<a href="view-source:https://scriptshack.net/apps/sl/card-storage-music-box/index.php?q=catalog" target="_blank">Tunes Catalog</a>
+<a href="https://scriptshack.net/apps/sl/card-storage-music-box/index.php?q=catalog&v=pretty" target="_blank">Tunes Catalog</a>.
+The ID you need to use is the left-most number of each record. Each record has a URL where you can listen the tune directly from the source.
 
+**`AnimationMode`: `none | 2x2 | 4x4` - Default `none`**.
+
+Set the animation mode to 4 frames (2x2) or 16 frames (4x4).
+
+**`FrameDelay`: `<float>``**. Frame delay in seconds.
+
+This is the time each frame will remain in view. The shorter the time the faster the animation. In general, a 2x2 animation will look better with relatively higher delays while a 4x4 animation will feel better with lower delays. 
 
 # What's next?
 
