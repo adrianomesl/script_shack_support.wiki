@@ -105,7 +105,26 @@ To create an animation, start by creating a texture with a 2x2 grid for 4 frames
 
 ## Setting animation speed
 
-We already discussed this earlier under **Optional Settings**. Use `AnimationMode` to specify the grid in use: "2x2" or "4x4". Then give `FrameDelay` a value in seconds to set the animation speed. 
+Refer to the next section **Optional Settings** for detailed information about settings. The two settings involved in animations are:  
+
+  * `AnimationMode` to specify the grid in use: "2x2" or "4x4".
+  * `FrameDelay` to set the speed between frames in seconds. 
+
+# Card Storage Music Box Compatibility
+
+**Ultimate Card** is now compatible with **Card Storage Music Box** (sold separately). This means that when a card is rezzed by the Music Box, it communicates with the box to make it play a specific tune, previously loaded into the card. 
+
+Refer to the **Optional Settings** section for detailed information.
+
+# Optional Settings
+
+With the new features *Card Storage Music Box** compatibility and *Animated Cards* configuration settings were added to the card. These settings are optional because integration with the music box and animated cards are optional features.
+If you use any of those things, then you should read this section.
+
+**`TuneID`: `<integer>` - Default `0`**. The ID of a tune from the catalog.
+
+To make the Card Storage Music Box play a specific tune when the card is rezzed, give `TuneID` the ID of the tune you want from the 
+<a href="view-source:https://scriptshack.net/apps/sl/card-storage-music-box/index.php?q=catalog" target="_blank">Tunes Catalog</a>
 
 
 # What's next?
