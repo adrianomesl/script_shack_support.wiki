@@ -1,4 +1,4 @@
-**Hand held card** (HHC) is a versatile **full permissions** celebration card system. Everywhere in the sales literature I claim that this is *the last card system you will ever buy*. Here's how I backup this claim: 
+**Ultimate Card** (HHC) is a versatile **full permissions** celebration card system. Everywhere in the sales literature I claim that this is *the last card system you will ever buy*. Here's how I backup this claim: 
 
 ## Versatile
 
@@ -22,7 +22,7 @@ In this section I'm going to guide you through the steps to setup a card to give
 
 ## Create a copy
 
-The first thing you will want to do is to create a copy of the object named **Hand held card**. I suggest that you rename it in a way that you can later find it in your inventory, for example: "To Mica for Xmas". 
+The first thing you will want to do is to create a copy of the object named **Ultimate Card**. I suggest that you rename it in a way that you can later find it in your inventory, for example: "To Mica for Xmas". 
 
 Move this copy to the folder where you will want to keep it from now on. It's important that you do this at this point; it will make things easier later. 
 
@@ -87,6 +87,26 @@ If a notecard is present, as soon as the recipient holds or rezzes the card, a m
     to take it.
 
 This behavior will be available for as long as the notecard remains inside the card's content. 
+
+# Animated Cards
+
+Since v2.0.0 it is possible to create animated cards. 
+The supported animation style is frame-to-frame. There are two options: 4 frames and 16 frames.
+
+To create an animation, start by creating a texture with a 2x2 grid for 4 frames and 4x4 for 16 frames. The frames will show in the order displayed in the images below:
+
+<a title="View full size image" target="_blank" href="https://raw.githubusercontent.com/adrianomesl/script_shack_support/refs/heads/main/images/UltimateCard-animated-card-2x2.png">
+<img src="https://raw.githubusercontent.com/adrianomesl/script_shack_support/refs/heads/main/images/UltimateCard-animated-card-2x2.png" width="600px" />
+</a>
+
+<a title="View full size image" target="_blank" href="https://raw.githubusercontent.com/adrianomesl/script_shack_support/refs/heads/main/images/UltimateCard-animated-card-4x4.png">
+<img src="https://raw.githubusercontent.com/adrianomesl/script_shack_support/refs/heads/main/images/UltimateCard-animated-card-4x4.png" width="600px" />
+</a>
+
+## Setting animation speed
+
+We already discussed this earlier under **Optional Settings**. Use `AnimationMode` to specify the grid in use: "2x2" or "4x4". Then give `FrameDelay` a value in seconds to set the animation speed. 
+
 
 # What's next?
 
